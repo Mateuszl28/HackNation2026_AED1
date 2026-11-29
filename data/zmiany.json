@@ -2,6 +2,181 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-11-29T11:09:56.641Z",
+   "poprzednio": 18583,
+   "teraz": 18595,
+   "dodane": 28,
+   "usuniete": 16,
+   "zmienione": 22,
+   "zmiany_pol": {
+    "dlugosc_geograficzna": 9,
+    "szerokosc_geograficzna": 9,
+    "opis_lokalizacji": 9,
+    "nazwa": 7,
+    "godziny_dostepnosci": 6,
+    "dysponent": 3,
+    "zdjecie_url": 2,
+    "data_ostatniej_kontroli": 2,
+    "telefon_kontaktowy": 2,
+    "dostep": 1,
+    "wewnatrz_budynku": 1,
+    "producent": 1,
+    "uwagi": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14423518201",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423586202",
+      "nazwa": "AED: AED w kapsule na ścianie budynku Posterunku Policji",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423592201",
+      "nazwa": "AED: AED w kapsule na ścianie budynku Urzędu Gminy w Dąbrównie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423716501",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423723701",
+      "nazwa": "Szkoła Podstawowa nr 78",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423849701",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423864901",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423943801",
+      "nazwa": "AED: Wrocławska 15, 55-040 Bielany Wrocławskie",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-13699296301",
+      "nazwa": "AED: Dostępny w godzinach pracy szkoły 7:00-21:00 od pon. - pt.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13699296302",
+      "nazwa": "AED: Dostępny w godzinach pracy szkoły 7:00-21:00 od pon. - pt.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14416365901",
+      "nazwa": "AED: na ścianie po lewej stronie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14416389701",
+      "nazwa": "AED: Portiernia",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14419270501",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14419277739",
+      "nazwa": "AED: Przy portiernii",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14419285509",
+      "nazwa": "AED: II piętro korytarz budynek szkolny",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14419285511",
+      "nazwa": "AED: Pomieszczenie techniczne - blok sportowy",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10601763405",
+      "nazwa": "AED: Na ścianie przy wejściu oraz w samochodach ratowniczych",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12640769326",
+      "nazwa": "AED: hall kasowo szatniowy, wejście od ulicy Fredry",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13272765165",
+      "nazwa": "InPost",
+      "pola": [
+       "dysponent",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13301844646",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "nazwa",
+       "opis_lokalizacji",
+       "telefon_kontaktowy",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13314462902",
+      "nazwa": "Salve",
+      "pola": [
+       "producent"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13434286201",
+      "nazwa": "AED: Wóz strażacki",
+      "pola": [
+       "data_ostatniej_kontroli"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14403770242",
+      "nazwa": "AED: przy wejściu głównym na zewnętrznej ścianie budynku",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14416620423",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-11-27T11:32:33.814Z",
    "poprzednio": 18541,
    "teraz": 18583,
