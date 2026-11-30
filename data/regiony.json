@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-11-29",
+  "data_wygenerowania": "2026-11-30",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -16,10 +16,23 @@
       "indeks_gotowosci": 49
     },
     {
+      "wojewodztwo": "wielkopolskie",
+      "terc": "30",
+      "aed": 2296,
+      "na_100_tys": 66,
+      "z_godzinami_pct": 41,
+      "z_opisem_pct": 95,
+      "z_kontrola_pct": 39,
+      "od_dysponentow_pct": 0,
+      "zbiory_dysponentow": 0,
+      "srednia_jakosc": 47,
+      "indeks_gotowosci": 49
+    },
+    {
       "wojewodztwo": "łódzkie",
       "terc": "10",
-      "aed": 1009,
-      "na_100_tys": 42.2,
+      "aed": 1010,
+      "na_100_tys": 42.3,
       "z_godzinami_pct": 38,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 41,
@@ -29,17 +42,17 @@
       "indeks_gotowosci": 48
     },
     {
-      "wojewodztwo": "wielkopolskie",
-      "terc": "30",
-      "aed": 2293,
-      "na_100_tys": 65.9,
+      "wojewodztwo": "podlaskie",
+      "terc": "20",
+      "aed": 356,
+      "na_100_tys": 30.6,
       "z_godzinami_pct": 41,
       "z_opisem_pct": 95,
-      "z_kontrola_pct": 38,
+      "z_kontrola_pct": 29,
       "od_dysponentow_pct": 0,
       "zbiory_dysponentow": 0,
-      "srednia_jakosc": 47,
-      "indeks_gotowosci": 48
+      "srednia_jakosc": 46,
+      "indeks_gotowosci": 47
     },
     {
       "wojewodztwo": "zachodniopomorskie",
@@ -57,11 +70,11 @@
     {
       "wojewodztwo": "dolnośląskie",
       "terc": "02",
-      "aed": 1673,
-      "na_100_tys": 58.2,
+      "aed": 1684,
+      "na_100_tys": 58.5,
       "z_godzinami_pct": 32,
       "z_opisem_pct": 92,
-      "z_kontrola_pct": 43,
+      "z_kontrola_pct": 44,
       "od_dysponentow_pct": 0,
       "zbiory_dysponentow": 0,
       "srednia_jakosc": 48,
@@ -81,22 +94,9 @@
       "indeks_gotowosci": 46
     },
     {
-      "wojewodztwo": "podlaskie",
-      "terc": "20",
-      "aed": 351,
-      "na_100_tys": 30.2,
-      "z_godzinami_pct": 41,
-      "z_opisem_pct": 95,
-      "z_kontrola_pct": 28,
-      "od_dysponentow_pct": 0,
-      "zbiory_dysponentow": 0,
-      "srednia_jakosc": 46,
-      "indeks_gotowosci": 46
-    },
-    {
       "wojewodztwo": "śląskie",
       "terc": "24",
-      "aed": 1748,
+      "aed": 1749,
       "na_100_tys": 40.2,
       "z_godzinami_pct": 39,
       "z_opisem_pct": 93,
@@ -122,7 +122,7 @@
     {
       "wojewodztwo": "mazowieckie",
       "terc": "14",
-      "aed": 2449,
+      "aed": 2450,
       "na_100_tys": 44.4,
       "z_godzinami_pct": 36,
       "z_opisem_pct": 91,
@@ -174,8 +174,8 @@
     {
       "wojewodztwo": "lubuskie",
       "terc": "08",
-      "aed": 581,
-      "na_100_tys": 59.6,
+      "aed": 582,
+      "na_100_tys": 59.7,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 40,
@@ -200,8 +200,8 @@
     {
       "wojewodztwo": "warmińsko-mazurskie",
       "terc": "28",
-      "aed": 696,
-      "na_100_tys": 50.4,
+      "aed": 697,
+      "na_100_tys": 50.5,
       "z_godzinami_pct": 33,
       "z_opisem_pct": 88,
       "z_kontrola_pct": 29,
