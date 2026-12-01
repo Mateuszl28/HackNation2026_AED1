@@ -2,6 +2,147 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-01T20:04:23.384Z",
+   "poprzednio": 18619,
+   "teraz": 18679,
+   "dodane": 60,
+   "usuniete": 0,
+   "zmienione": 8,
+   "zmiany_pol": {
+    "data_ostatniej_kontroli": 6,
+    "nazwa": 3,
+    "opis_lokalizacji": 3,
+    "dostep": 3,
+    "godziny_dostepnosci": 2,
+    "dlugosc_geograficzna": 2,
+    "szerokosc_geograficzna": 2,
+    "dysponent": 1,
+    "wewnatrz_budynku": 1,
+    "kondygnacja": 1,
+    "telefon_kontaktowy": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14433103359",
+      "nazwa": "Gmina Stare Pole",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433127442",
+      "nazwa": "Gmina Stare Pole",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433131001",
+      "nazwa": "AED: Na ścianie przy wejściu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433189007",
+      "nazwa": "Gmina Stare Pole",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433189826",
+      "nazwa": "Gmina Stare Pole",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433199001",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433199301",
+      "nazwa": "AED: Na ścianie przy wejściu po lewej stronie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14433199302",
+      "nazwa": "AED: Na ścianie przy wejściu po lewej stronie",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11073352205",
+      "nazwa": "OBI",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11840740189",
+      "nazwa": "AED: Wejście",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dlugosc_geograficzna",
+       "godziny_dostepnosci",
+       "szerokosc_geograficzna",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13622748901",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13998542901",
+      "nazwa": "AED: Wewnątrz przedszkola, szatnia dla dzieci.",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "kondygnacja",
+       "nazwa",
+       "opis_lokalizacji",
+       "telefon_kontaktowy"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14416345801",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14419534301",
+      "nazwa": "AED: Ściana obok Auli",
+      "pola": [
+       "data_ostatniej_kontroli"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423943801",
+      "nazwa": "AED: Wrocławska 15, 55-040 Bielany Wrocławskie",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14424021801",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-11-30T12:32:42.265Z",
    "poprzednio": 18595,
    "teraz": 18619,
