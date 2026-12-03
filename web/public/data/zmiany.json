@@ -2,6 +2,160 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-03T01:13:04.910Z",
+   "poprzednio": 18679,
+   "teraz": 18713,
+   "dodane": 37,
+   "usuniete": 3,
+   "zmienione": 22,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 14,
+    "data_ostatniej_kontroli": 6,
+    "nazwa": 6,
+    "opis_lokalizacji": 5,
+    "dostep": 4,
+    "dysponent": 4,
+    "wewnatrz_budynku": 4,
+    "dlugosc_geograficzna": 3,
+    "szerokosc_geograficzna": 3,
+    "telefon_kontaktowy": 3,
+    "zdjecie_url": 2
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14441928101",
+      "nazwa": "AED: Na ścianie, po lewej stronie od wejścia.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14441997701",
+      "nazwa": "AED: Na ścianie przy wejściu w przedszkolu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14442028201",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14442037101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14442039101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14442043601",
+      "nazwa": "AED: Stojak zewnętrzny przed Muzeum Kolejnictwa w Kościerzynie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14442047001",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14442048401",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14419534301",
+      "nazwa": "AED: Ściana obok Auli",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14432639701",
+      "nazwa": "AED: W hollu budynku, przy wejściu.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9676397317",
+      "nazwa": "AED: W hollu budynku.",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10543676809",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "dlugosc_geograficzna",
+       "godziny_dostepnosci",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11012134405",
+      "nazwa": "AED: Państwowa Straż Pożarna",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "telefon_kontaktowy"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765191",
+      "nazwa": "Ochotnicza Straż Pożarna w Jarocinie",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765192",
+      "nazwa": "Ochotnicza Straż Pożarna w Domostawie",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12240958601",
+      "nazwa": "PKP Polskie Linie Kolejowe",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13454380654",
+      "nazwa": "Ochotnicza Straż Pożarna Ursus",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "opis_lokalizacji",
+       "telefon_kontaktowy"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13461801801",
+      "nazwa": "Szkoła Podstawowa im. Kawalerów Orderu Uśmiechu w Kobylnicy",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13473102501",
+      "nazwa": "Ośrodek Sportowo-Rekreacyjny w Zabierzowie",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-01T20:04:23.384Z",
    "poprzednio": 18619,
    "teraz": 18679,
