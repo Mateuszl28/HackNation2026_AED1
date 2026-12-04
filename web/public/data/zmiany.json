@@ -2,6 +2,159 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-04T03:41:56.710Z",
+   "poprzednio": 18713,
+   "teraz": 18743,
+   "dodane": 30,
+   "usuniete": 0,
+   "zmienione": 44,
+   "zmiany_pol": {
+    "producent": 36,
+    "model": 35,
+    "opis_lokalizacji": 8,
+    "nazwa": 7,
+    "data_ostatniej_kontroli": 5,
+    "kondygnacja": 4,
+    "dysponent": 4,
+    "dostep": 3,
+    "godziny_dostepnosci": 3,
+    "wewnatrz_budynku": 3,
+    "dlugosc_geograficzna": 3,
+    "szerokosc_geograficzna": 3,
+    "telefon_kontaktowy": 2,
+    "zdjecie_url": 2
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14444660801",
+      "nazwa": "AED: Samodzielny Publiczny Zakład Opieki Zdrowotnej w Chynowie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444661801",
+      "nazwa": "AED: OSP Chynów",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444663481",
+      "nazwa": "OSP Sołki",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444797701",
+      "nazwa": "AED: W pojazdach OSP Ursus.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444803801",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444844101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444856101",
+      "nazwa": "AED: Parter - pomieszczenie socjalne",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14444916301",
+      "nazwa": "AED: Przy wjeździe do Miejskiego Przedszkola nr 1 w Józefowie",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11012134405",
+      "nazwa": "AED: W samochodach PSP.",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11104789685",
+      "nazwa": "Ochotnicza Straż Pożarna w Majdanie Nepryskim",
+      "pola": [
+       "model",
+       "producent"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11592013190",
+      "nazwa": "Ochotnicza Straż Pożarna w Zamchu",
+      "pola": [
+       "model",
+       "producent"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12059409001",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "kondygnacja",
+       "nazwa",
+       "opis_lokalizacji",
+       "telefon_kontaktowy",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12061538679",
+      "nazwa": "Ochotnicza Straż Pożarna w Białej",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dysponent",
+       "godziny_dostepnosci",
+       "model",
+       "nazwa",
+       "opis_lokalizacji",
+       "producent",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12061538680",
+      "nazwa": "Ochotnicza Straż Pożarna w Momotach Górnych",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dysponent",
+       "godziny_dostepnosci",
+       "model",
+       "nazwa",
+       "opis_lokalizacji",
+       "producent",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12582332290",
+      "nazwa": "Ochotnicza Straż Pożarna w Turobinie",
+      "pola": [
+       "model",
+       "producent"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13287735481",
+      "nazwa": "Politechnika Rzeszowska",
+      "pola": [
+       "producent"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-03T01:13:04.910Z",
    "poprzednio": 18679,
    "teraz": 18713,
