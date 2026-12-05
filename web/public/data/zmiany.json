@@ -2,6 +2,151 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-05T11:17:50.128Z",
+   "poprzednio": 18743,
+   "teraz": 18765,
+   "dodane": 23,
+   "usuniete": 1,
+   "zmienione": 16,
+   "zmiany_pol": {
+    "data_ostatniej_kontroli": 8,
+    "opis_lokalizacji": 7,
+    "godziny_dostepnosci": 6,
+    "nazwa": 6,
+    "telefon_kontaktowy": 5,
+    "dlugosc_geograficzna": 4,
+    "szerokosc_geograficzna": 4,
+    "dostep": 4,
+    "dysponent": 3,
+    "zdjecie_url": 3,
+    "wewnatrz_budynku": 2,
+    "kondygnacja": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14451735670",
+      "nazwa": "XCIV Liceum Ogólnokształcące im. gen. Stanisława Maczka",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14451820301",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452029836",
+      "nazwa": "OSP Przejęsław",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452126101",
+      "nazwa": "AED: portiernia Szkoły",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452157501",
+      "nazwa": "AED: Główny hol Ratusza",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452165302",
+      "nazwa": "AED: W budynku A Straży Miejskiej w Gliwicach, parter",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452166401",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452167201",
+      "nazwa": "AED: Na wozie bojowym OSP",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14212916902",
+      "nazwa": "AED: Przy wejściu na ścianie",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10582841805",
+      "nazwa": "Wojewódzka Stacja Sanitarno-Epidemiologiczna",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12083169076",
+      "nazwa": "AED: w samochodzie OSP",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12512988102",
+      "nazwa": "SKKP Gryfice",
+      "pola": [
+       "dostep",
+       "dysponent",
+       "nazwa",
+       "opis_lokalizacji",
+       "telefon_kontaktowy",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12615606401",
+      "nazwa": "OSP Przejęsław",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14432722801",
+      "nazwa": "Epi-Centrum Nauki",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14432817815",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14432818208",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14432851301",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-04T03:41:56.710Z",
    "poprzednio": 18713,
    "teraz": 18743,
