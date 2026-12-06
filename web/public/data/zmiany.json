@@ -2,6 +2,70 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-06T11:03:25.087Z",
+   "poprzednio": 18765,
+   "teraz": 18770,
+   "dodane": 5,
+   "usuniete": 0,
+   "zmienione": 3,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 3
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14455121601",
+      "nazwa": "AEDMAX24.PL",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14455326902",
+      "nazwa": "AED: hol",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14455331201",
+      "nazwa": "AED: Na ścianie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14455533959",
+      "nazwa": "AED: Po lewej obok wejścia do budynku.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14456146601",
+      "nazwa": "AED: Budynek remizy",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-12066275590",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9347595917",
+      "nazwa": "Auchan Kołbaskowo",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9530835740",
+      "nazwa": "Urząd Marszałkowski Województwa Pomorskiego w Gdańsku",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-05T11:17:50.128Z",
    "poprzednio": 18743,
    "teraz": 18765,
