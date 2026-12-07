@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-06",
+  "data_wygenerowania": "2026-12-07",
   "powiaty": [
     {
       "id": "190",
@@ -624,7 +624,7 @@
       "aed": 89,
       "z_godzinami_pct": 66,
       "z_opisem_pct": 87,
-      "z_kontrola_pct": 19,
+      "z_kontrola_pct": 20,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 50
     },
@@ -1366,17 +1366,6 @@
       "indeks_gotowosci": 47
     },
     {
-      "id": "29",
-      "powiat": "powiat słupecki",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 69,
-      "z_godzinami_pct": 19,
-      "z_opisem_pct": 87,
-      "z_kontrola_pct": 74,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 47
-    },
-    {
       "id": "277",
       "powiat": "powiat tatrzański",
       "wojewodztwo": "małopolskie",
@@ -1740,6 +1729,17 @@
       "indeks_gotowosci": 46
     },
     {
+      "id": "29",
+      "powiat": "powiat słupecki",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 70,
+      "z_godzinami_pct": 19,
+      "z_opisem_pct": 87,
+      "z_kontrola_pct": 73,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 46
+    },
+    {
       "id": "176",
       "powiat": "powiat kolbuszowski",
       "wojewodztwo": "podkarpackie",
@@ -1820,10 +1820,10 @@
       "id": "44",
       "powiat": "powiat brodnicki",
       "wojewodztwo": "kujawsko-pomorskie",
-      "aed": 43,
+      "aed": 44,
       "z_godzinami_pct": 7,
       "z_opisem_pct": 91,
-      "z_kontrola_pct": 84,
+      "z_kontrola_pct": 82,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 46
     },
@@ -2510,6 +2510,17 @@
       "indeks_gotowosci": 44
     },
     {
+      "id": "249",
+      "powiat": "powiat kłodzki",
+      "wojewodztwo": "dolnośląskie",
+      "aed": 89,
+      "z_godzinami_pct": 28,
+      "z_opisem_pct": 93,
+      "z_kontrola_pct": 31,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 43
+    },
+    {
       "id": "325",
       "powiat": "powiat sanocki",
       "wojewodztwo": "podkarpackie",
@@ -2605,6 +2616,17 @@
       "z_godzinami_pct": 45,
       "z_opisem_pct": 89,
       "z_kontrola_pct": 13,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 43
+    },
+    {
+      "id": "240",
+      "powiat": "powiat gryficki",
+      "wojewodztwo": "zachodniopomorskie",
+      "aed": 35,
+      "z_godzinami_pct": 49,
+      "z_opisem_pct": 86,
+      "z_kontrola_pct": 11,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 43
     },
@@ -2785,17 +2807,6 @@
       "indeks_gotowosci": 42
     },
     {
-      "id": "249",
-      "powiat": "powiat kłodzki",
-      "wojewodztwo": "dolnośląskie",
-      "aed": 88,
-      "z_godzinami_pct": 27,
-      "z_opisem_pct": 93,
-      "z_kontrola_pct": 31,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 42
-    },
-    {
       "id": "181",
       "powiat": "powiat kościański",
       "wojewodztwo": "wielkopolskie",
@@ -2880,17 +2891,6 @@
       "z_godzinami_pct": 17,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 36,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 42
-    },
-    {
-      "id": "240",
-      "powiat": "powiat gryficki",
-      "wojewodztwo": "zachodniopomorskie",
-      "aed": 34,
-      "z_godzinami_pct": 50,
-      "z_opisem_pct": 85,
-      "z_kontrola_pct": 9,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 42
     },
@@ -3786,6 +3786,17 @@
       "indeks_gotowosci": 37
     },
     {
+      "id": "254",
+      "powiat": "powiat lubartowski",
+      "wojewodztwo": "lubelskie",
+      "aed": 34,
+      "z_godzinami_pct": 21,
+      "z_opisem_pct": 91,
+      "z_kontrola_pct": 15,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 37
+    },
+    {
       "id": "95",
       "powiat": "powiat lipnowski",
       "wojewodztwo": "kujawsko-pomorskie",
@@ -3892,17 +3903,6 @@
       "z_godzinami_pct": 15,
       "z_opisem_pct": 62,
       "z_kontrola_pct": 65,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 36
-    },
-    {
-      "id": "254",
-      "powiat": "powiat lubartowski",
-      "wojewodztwo": "lubelskie",
-      "aed": 33,
-      "z_godzinami_pct": 18,
-      "z_opisem_pct": 91,
-      "z_kontrola_pct": 15,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 36
     },

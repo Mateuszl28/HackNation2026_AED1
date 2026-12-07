@@ -2,6 +2,119 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-07T12:18:26.044Z",
+   "poprzednio": 18770,
+   "teraz": 18775,
+   "dodane": 5,
+   "usuniete": 0,
+   "zmienione": 9,
+   "zmiany_pol": {
+    "dlugosc_geograficzna": 5,
+    "szerokosc_geograficzna": 5,
+    "zdjecie_url": 2,
+    "data_ostatniej_kontroli": 2,
+    "godziny_dostepnosci": 1,
+    "nazwa": 1,
+    "opis_lokalizacji": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14457468791",
+      "nazwa": "Stowarzyszenie Aktywnie w Przyszłość",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14458536800",
+      "nazwa": "AED: w czarnej kapsule na ścianie remizy OSP, obok bramy nr 1",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14459845207",
+      "nazwa": "VOBRO",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460205801",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460557601",
+      "nazwa": "23 Wojskowy Szpital Uzdrowiskowo-Rehabilitacyjny SP ZOZ",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-12133870577",
+      "nazwa": "AED: obok wejścia",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13074973973",
+      "nazwa": "AED: na ścianie OSP",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13408292241",
+      "nazwa": "AED: Przy wejściu, po stronie kas biletowych.",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13639233593",
+      "nazwa": "AED: na zewnątrz - frontowa ściana budynku",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14087933701",
+      "nazwa": "Bardzo Dobra Fundacja",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14419395201",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14432795201",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dlugosc_geograficzna",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14452126101",
+      "nazwa": "AED: portiernia Szkoły",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-06T11:03:25.087Z",
    "poprzednio": 18765,
    "teraz": 18770,
