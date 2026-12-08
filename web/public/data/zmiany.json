@@ -2,6 +2,161 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-08T13:48:24.392Z",
+   "poprzednio": 18775,
+   "teraz": 18829,
+   "dodane": 54,
+   "usuniete": 0,
+   "zmienione": 29,
+   "zmiany_pol": {
+    "data_ostatniej_kontroli": 20,
+    "opis_lokalizacji": 19,
+    "nazwa": 16,
+    "dostep": 9,
+    "telefon_kontaktowy": 7,
+    "kondygnacja": 6,
+    "dysponent": 5,
+    "wewnatrz_budynku": 5,
+    "godziny_dostepnosci": 4,
+    "zdjecie_url": 4,
+    "dlugosc_geograficzna": 3,
+    "szerokosc_geograficzna": 3
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14460876642",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460877158",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460877163",
+      "nazwa": "AED: wewnątrz kliniki Pod, na prawo od drzwi",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460967224",
+      "nazwa": "Ochotnicza Straż Pożarna w Wólce Ratajskiej",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460967231",
+      "nazwa": "Ochotnicza Straż Pożarna w Maliniu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460967234",
+      "nazwa": "Ochotnicza Straż Pożarna w Chrzanowie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460967235",
+      "nazwa": "Ochotnicza Straż Pożarna w Batorzu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460967236",
+      "nazwa": "Ochotnicza Straż Pożarna w Andrzejowie",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-12076105561",
+      "nazwa": "Ochotnicza Straż Pożarna w Stojeszynie",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12076105563",
+      "nazwa": "Ochotnicza Straż Pożarna w Modliborzycach",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12076105564",
+      "nazwa": "Ochotnicza Straż Pożarna w Wierzchowiskach Pierwszych",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12573734002",
+      "nazwa": "AED: Garaż przy Budynku biura Nadleśnictwa Piotrków",
+      "pola": [
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12582910847",
+      "nazwa": "AED: Na zachodniej ścianie budynku szkoły (przy piaskownicy)",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12986988201",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13355764101",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "kondygnacja",
+       "opis_lokalizacji",
+       "telefon_kontaktowy"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13381126268",
+      "nazwa": "AED: przy wejściu głównym",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "kondygnacja",
+       "nazwa",
+       "opis_lokalizacji",
+       "telefon_kontaktowy"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-07T12:18:26.044Z",
    "poprzednio": 18770,
    "teraz": 18775,

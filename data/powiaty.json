@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-07",
+  "data_wygenerowania": "2026-12-08",
   "powiaty": [
     {
       "id": "190",
@@ -240,6 +240,17 @@
       "z_godzinami_pct": 46,
       "z_opisem_pct": 94,
       "z_kontrola_pct": 58,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 54
+    },
+    {
+      "id": "340",
+      "powiat": "powiat janowski",
+      "wojewodztwo": "lubelskie",
+      "aed": 36,
+      "z_godzinami_pct": 81,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 3,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 54
     },
@@ -610,10 +621,10 @@
       "id": "379",
       "powiat": "powiat poznański",
       "wojewodztwo": "wielkopolskie",
-      "aed": 313,
-      "z_godzinami_pct": 34,
+      "aed": 315,
+      "z_godzinami_pct": 33,
       "z_opisem_pct": 98,
-      "z_kontrola_pct": 51,
+      "z_kontrola_pct": 52,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 50
     },
@@ -658,17 +669,6 @@
       "z_godzinami_pct": 45,
       "z_opisem_pct": 91,
       "z_kontrola_pct": 46,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 50
-    },
-    {
-      "id": "274",
-      "powiat": "powiat policki",
-      "wojewodztwo": "zachodniopomorskie",
-      "aed": 57,
-      "z_godzinami_pct": 47,
-      "z_opisem_pct": 96,
-      "z_kontrola_pct": 33,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 50
     },
@@ -819,10 +819,10 @@
       "id": "33",
       "powiat": "powiat Wrocław",
       "wojewodztwo": "dolnośląskie",
-      "aed": 617,
-      "z_godzinami_pct": 26,
-      "z_opisem_pct": 94,
-      "z_kontrola_pct": 64,
+      "aed": 650,
+      "z_godzinami_pct": 25,
+      "z_opisem_pct": 95,
+      "z_kontrola_pct": 66,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -1080,6 +1080,17 @@
       "indeks_gotowosci": 48
     },
     {
+      "id": "274",
+      "powiat": "powiat policki",
+      "wojewodztwo": "zachodniopomorskie",
+      "aed": 59,
+      "z_godzinami_pct": 46,
+      "z_opisem_pct": 93,
+      "z_kontrola_pct": 32,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 48
+    },
+    {
       "id": "297",
       "powiat": "powiat radomszczański",
       "wojewodztwo": "łódzkie",
@@ -1186,17 +1197,6 @@
       "z_godzinami_pct": 38,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 34,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "340",
-      "powiat": "powiat janowski",
-      "wojewodztwo": "lubelskie",
-      "aed": 28,
-      "z_godzinami_pct": 61,
-      "z_opisem_pct": 96,
-      "z_kontrola_pct": 4,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1314,7 +1314,7 @@
       "id": "302",
       "powiat": "powiat Warszawa",
       "wojewodztwo": "mazowieckie",
-      "aed": 1088,
+      "aed": 1089,
       "z_godzinami_pct": 42,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 32,
@@ -1987,8 +1987,8 @@
       "wojewodztwo": "warmińsko-mazurskie",
       "aed": 85,
       "z_godzinami_pct": 19,
-      "z_opisem_pct": 95,
-      "z_kontrola_pct": 52,
+      "z_opisem_pct": 96,
+      "z_kontrola_pct": 53,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2939,6 +2939,17 @@
       "indeks_gotowosci": 42
     },
     {
+      "id": "7",
+      "powiat": "powiat węgrowski",
+      "wojewodztwo": "mazowieckie",
+      "aed": 21,
+      "z_godzinami_pct": 10,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 43,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 42
+    },
+    {
       "id": "103",
       "powiat": "powiat głubczycki",
       "wojewodztwo": "opolskie",
@@ -3126,6 +3137,17 @@
       "indeks_gotowosci": 41
     },
     {
+      "id": "109",
+      "powiat": "powiat lęborski",
+      "wojewodztwo": "pomorskie",
+      "aed": 30,
+      "z_godzinami_pct": 30,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 17,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 41
+    },
+    {
       "id": "300",
       "powiat": "powiat jarosławski",
       "wojewodztwo": "podkarpackie",
@@ -3144,17 +3166,6 @@
       "z_godzinami_pct": 39,
       "z_opisem_pct": 96,
       "z_kontrola_pct": 4,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 41
-    },
-    {
-      "id": "109",
-      "powiat": "powiat lęborski",
-      "wojewodztwo": "pomorskie",
-      "aed": 28,
-      "z_godzinami_pct": 29,
-      "z_opisem_pct": 96,
-      "z_kontrola_pct": 18,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 41
     },
@@ -3467,6 +3478,17 @@
       "indeks_gotowosci": 39
     },
     {
+      "id": "17",
+      "powiat": "powiat łańcucki",
+      "wojewodztwo": "podkarpackie",
+      "aed": 45,
+      "z_godzinami_pct": 22,
+      "z_opisem_pct": 98,
+      "z_kontrola_pct": 16,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 39
+    },
+    {
       "id": "231",
       "powiat": "powiat kluczborski",
       "wojewodztwo": "opolskie",
@@ -3474,17 +3496,6 @@
       "z_godzinami_pct": 20,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 27,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 39
-    },
-    {
-      "id": "17",
-      "powiat": "powiat łańcucki",
-      "wojewodztwo": "podkarpackie",
-      "aed": 44,
-      "z_godzinami_pct": 23,
-      "z_opisem_pct": 98,
-      "z_kontrola_pct": 14,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 39
     },
@@ -3540,17 +3551,6 @@
       "z_godzinami_pct": 18,
       "z_opisem_pct": 94,
       "z_kontrola_pct": 29,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 39
-    },
-    {
-      "id": "7",
-      "powiat": "powiat węgrowski",
-      "wojewodztwo": "mazowieckie",
-      "aed": 16,
-      "z_godzinami_pct": 13,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 25,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 39
     },
