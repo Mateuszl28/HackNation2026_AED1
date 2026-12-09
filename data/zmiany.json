@@ -2,6 +2,164 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-09T15:42:29.359Z",
+   "poprzednio": 18829,
+   "teraz": 18844,
+   "dodane": 19,
+   "usuniete": 4,
+   "zmienione": 19,
+   "zmiany_pol": {
+    "data_ostatniej_kontroli": 9,
+    "opis_lokalizacji": 8,
+    "nazwa": 6,
+    "telefon_kontaktowy": 5,
+    "godziny_dostepnosci": 4,
+    "dostep": 3,
+    "zdjecie_url": 2,
+    "producent": 2,
+    "dlugosc_geograficzna": 2,
+    "szerokosc_geograficzna": 2,
+    "kondygnacja": 1,
+    "dysponent": 1,
+    "wewnatrz_budynku": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14464953701",
+      "nazwa": "AED: za drzwiami wejściowymi do placówki",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464994001",
+      "nazwa": "AED: na ścianie po lewej stronie przy wejściu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14465015701",
+      "nazwa": "AED: obok dyżurki",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14465500701",
+      "nazwa": "AED: Remiza OSP Lubin",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14465582103",
+      "nazwa": "AED: na ścianie kościoła, po prawej stronie drzwi",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14465824845",
+      "nazwa": "AED: w czarnej kapsule na ścianie remizy OSP",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14465902293",
+      "nazwa": "AED: przy wejściu do szkoły, w czarnej kapsule",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14465975802",
+      "nazwa": "AED: W wejsciu na parterze",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14091319301",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464634601",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464642501",
+      "nazwa": "AED: na korytarzu obok kuchni",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464728001",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11125493413",
+      "nazwa": "Nadleśnictwo Goleniów",
+      "pola": [
+       "data_ostatniej_kontroli"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13071622034",
+      "nazwa": "Wydział Chemiczny Instytut Technologii Polimerów i Barwników",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13071643708",
+      "nazwa": "Politechnika Łódzka Wydział Biotechnologii i Nauk o Żywności",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13071668631",
+      "nazwa": "Politechnika Łódzka Wydział Biotechnologii i Nauk o Żywności",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13460284220",
+      "nazwa": "AED: Na ścianie przy wejściu",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "kondygnacja",
+       "nazwa",
+       "opis_lokalizacji",
+       "telefon_kontaktowy",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13675249686",
+      "nazwa": "Urząd Skarbowy w Biłgoraju",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "opis_lokalizacji",
+       "producent",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14248738501",
+      "nazwa": "OSP Nadarzyn",
+      "pola": [
+       "dlugosc_geograficzna",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14321898702",
+      "nazwa": "RKO-TIME www.rko-time.pl",
+      "pola": [
+       "data_ostatniej_kontroli"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-08T13:48:24.392Z",
    "poprzednio": 18775,
    "teraz": 18829,

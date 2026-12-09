@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-08",
+  "data_wygenerowania": "2026-12-09",
   "powiaty": [
     {
       "id": "190",
@@ -74,7 +74,7 @@
       "aed": 63,
       "z_godzinami_pct": 92,
       "z_opisem_pct": 95,
-      "z_kontrola_pct": 8,
+      "z_kontrola_pct": 10,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 58
     },
@@ -170,10 +170,10 @@
       "id": "184",
       "powiat": "powiat Kielce",
       "wojewodztwo": "świętokrzyskie",
-      "aed": 94,
+      "aed": 95,
       "z_godzinami_pct": 71,
       "z_opisem_pct": 94,
-      "z_kontrola_pct": 26,
+      "z_kontrola_pct": 25,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 55
     },
@@ -185,17 +185,6 @@
       "z_godzinami_pct": 53,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 47,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 55
-    },
-    {
-      "id": "291",
-      "powiat": "powiat zamojski",
-      "wojewodztwo": "lubelskie",
-      "aed": 32,
-      "z_godzinami_pct": 63,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 28,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 55
     },
@@ -251,6 +240,17 @@
       "z_godzinami_pct": 81,
       "z_opisem_pct": 97,
       "z_kontrola_pct": 3,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 54
+    },
+    {
+      "id": "291",
+      "powiat": "powiat zamojski",
+      "wojewodztwo": "lubelskie",
+      "aed": 33,
+      "z_godzinami_pct": 61,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 30,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 54
     },
@@ -819,10 +819,10 @@
       "id": "33",
       "powiat": "powiat Wrocław",
       "wojewodztwo": "dolnośląskie",
-      "aed": 650,
+      "aed": 654,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 95,
-      "z_kontrola_pct": 66,
+      "z_kontrola_pct": 67,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -830,10 +830,10 @@
       "id": "331",
       "powiat": "powiat Rzeszów",
       "wojewodztwo": "podkarpackie",
-      "aed": 132,
+      "aed": 133,
       "z_godzinami_pct": 56,
       "z_opisem_pct": 91,
-      "z_kontrola_pct": 22,
+      "z_kontrola_pct": 23,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -852,7 +852,7 @@
       "id": "104",
       "powiat": "powiat nowosądecki",
       "wojewodztwo": "małopolskie",
-      "aed": 96,
+      "aed": 97,
       "z_godzinami_pct": 49,
       "z_opisem_pct": 96,
       "z_kontrola_pct": 25,
@@ -930,7 +930,7 @@
       "powiat": "powiat stalowowolski",
       "wojewodztwo": "podkarpackie",
       "aed": 44,
-      "z_godzinami_pct": 50,
+      "z_godzinami_pct": 52,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 18,
       "od_dysponentow_pct": 0,
@@ -1237,10 +1237,10 @@
       "id": "78",
       "powiat": "powiat wągrowiecki",
       "wojewodztwo": "wielkopolskie",
-      "aed": 23,
-      "z_godzinami_pct": 35,
+      "aed": 24,
+      "z_godzinami_pct": 33,
       "z_opisem_pct": 96,
-      "z_kontrola_pct": 43,
+      "z_kontrola_pct": 46,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1314,7 +1314,7 @@
       "id": "302",
       "powiat": "powiat Warszawa",
       "wojewodztwo": "mazowieckie",
-      "aed": 1089,
+      "aed": 1091,
       "z_godzinami_pct": 42,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 32,
@@ -1347,7 +1347,7 @@
       "id": "166",
       "powiat": "powiat pruszkowski",
       "wojewodztwo": "mazowieckie",
-      "aed": 97,
+      "aed": 98,
       "z_godzinami_pct": 32,
       "z_opisem_pct": 96,
       "z_kontrola_pct": 44,
@@ -1740,6 +1740,17 @@
       "indeks_gotowosci": 46
     },
     {
+      "id": "71",
+      "powiat": "powiat bocheński",
+      "wojewodztwo": "małopolskie",
+      "aed": 59,
+      "z_godzinami_pct": 22,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 49,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 46
+    },
+    {
       "id": "176",
       "powiat": "powiat kolbuszowski",
       "wojewodztwo": "podkarpackie",
@@ -2044,17 +2055,6 @@
       "z_godzinami_pct": 40,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 25,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 45
-    },
-    {
-      "id": "71",
-      "powiat": "powiat bocheński",
-      "wojewodztwo": "małopolskie",
-      "aed": 57,
-      "z_godzinami_pct": 19,
-      "z_opisem_pct": 96,
-      "z_kontrola_pct": 51,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2513,7 +2513,7 @@
       "id": "249",
       "powiat": "powiat kłodzki",
       "wojewodztwo": "dolnośląskie",
-      "aed": 89,
+      "aed": 88,
       "z_godzinami_pct": 28,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 31,
@@ -2766,7 +2766,7 @@
       "id": "14",
       "powiat": "powiat Kraków",
       "wojewodztwo": "małopolskie",
-      "aed": 355,
+      "aed": 356,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 39,
@@ -2868,7 +2868,7 @@
       "aed": 47,
       "z_godzinami_pct": 30,
       "z_opisem_pct": 94,
-      "z_kontrola_pct": 23,
+      "z_kontrola_pct": 26,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 42
     },
@@ -3071,6 +3071,17 @@
       "indeks_gotowosci": 41
     },
     {
+      "id": "362",
+      "powiat": "powiat kamieński",
+      "wojewodztwo": "zachodniopomorskie",
+      "aed": 59,
+      "z_godzinami_pct": 42,
+      "z_opisem_pct": 86,
+      "z_kontrola_pct": 14,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 41
+    },
+    {
       "id": "66",
       "powiat": "powiat przemyski",
       "wojewodztwo": "podkarpackie",
@@ -3078,17 +3089,6 @@
       "z_godzinami_pct": 31,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 24,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 41
-    },
-    {
-      "id": "362",
-      "powiat": "powiat kamieński",
-      "wojewodztwo": "zachodniopomorskie",
-      "aed": 58,
-      "z_godzinami_pct": 41,
-      "z_opisem_pct": 86,
-      "z_kontrola_pct": 14,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 41
     },
