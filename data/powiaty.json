@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-09",
+  "data_wygenerowania": "2026-12-10",
   "powiaty": [
     {
       "id": "190",
@@ -57,6 +57,17 @@
       "indeks_gotowosci": 60
     },
     {
+      "id": "201",
+      "powiat": "powiat leski",
+      "wojewodztwo": "podkarpackie",
+      "aed": 29,
+      "z_godzinami_pct": 66,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 48,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 59
+    },
+    {
       "id": "219",
       "powiat": "powiat żuromiński",
       "wojewodztwo": "mazowieckie",
@@ -108,17 +119,6 @@
       "z_godzinami_pct": 72,
       "z_opisem_pct": 99,
       "z_kontrola_pct": 26,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 57
-    },
-    {
-      "id": "201",
-      "powiat": "powiat leski",
-      "wojewodztwo": "podkarpackie",
-      "aed": 29,
-      "z_godzinami_pct": 62,
-      "z_opisem_pct": 97,
-      "z_kontrola_pct": 48,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 57
     },
@@ -255,22 +255,11 @@
       "indeks_gotowosci": 54
     },
     {
-      "id": "250",
-      "powiat": "powiat Tychy",
-      "wojewodztwo": "śląskie",
-      "aed": 32,
-      "z_godzinami_pct": 53,
-      "z_opisem_pct": 91,
-      "z_kontrola_pct": 56,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 54
-    },
-    {
       "id": "241",
       "powiat": "powiat myszkowski",
       "wojewodztwo": "śląskie",
-      "aed": 31,
-      "z_godzinami_pct": 71,
+      "aed": 32,
+      "z_godzinami_pct": 72,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 13,
       "od_dysponentow_pct": 0,
@@ -350,6 +339,17 @@
       "z_godzinami_pct": 67,
       "z_opisem_pct": 94,
       "z_kontrola_pct": 25,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 53
+    },
+    {
+      "id": "250",
+      "powiat": "powiat Tychy",
+      "wojewodztwo": "śląskie",
+      "aed": 33,
+      "z_godzinami_pct": 52,
+      "z_opisem_pct": 88,
+      "z_kontrola_pct": 55,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 53
     },
@@ -479,7 +479,7 @@
       "powiat": "powiat rzeszowski",
       "wojewodztwo": "podkarpackie",
       "aed": 97,
-      "z_godzinami_pct": 52,
+      "z_godzinami_pct": 53,
       "z_opisem_pct": 98,
       "z_kontrola_pct": 28,
       "od_dysponentow_pct": 0,
@@ -819,10 +819,10 @@
       "id": "33",
       "powiat": "powiat Wrocław",
       "wojewodztwo": "dolnośląskie",
-      "aed": 654,
+      "aed": 653,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 95,
-      "z_kontrola_pct": 67,
+      "z_kontrola_pct": 66,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -830,10 +830,10 @@
       "id": "331",
       "powiat": "powiat Rzeszów",
       "wojewodztwo": "podkarpackie",
-      "aed": 133,
-      "z_godzinami_pct": 56,
+      "aed": 135,
+      "z_godzinami_pct": 59,
       "z_opisem_pct": 91,
-      "z_kontrola_pct": 23,
+      "z_kontrola_pct": 22,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -1058,13 +1058,13 @@
       "indeks_gotowosci": 49
     },
     {
-      "id": "216",
-      "powiat": "powiat strzyżowski",
-      "wojewodztwo": "podkarpackie",
-      "aed": 83,
-      "z_godzinami_pct": 42,
-      "z_opisem_pct": 98,
-      "z_kontrola_pct": 29,
+      "id": "274",
+      "powiat": "powiat policki",
+      "wojewodztwo": "zachodniopomorskie",
+      "aed": 60,
+      "z_godzinami_pct": 45,
+      "z_opisem_pct": 93,
+      "z_kontrola_pct": 33,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1076,17 +1076,6 @@
       "z_godzinami_pct": 47,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 20,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "274",
-      "powiat": "powiat policki",
-      "wojewodztwo": "zachodniopomorskie",
-      "aed": 59,
-      "z_godzinami_pct": 46,
-      "z_opisem_pct": 93,
-      "z_kontrola_pct": 32,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1149,10 +1138,10 @@
       "id": "282",
       "powiat": "powiat tomaszowski",
       "wojewodztwo": "łódzkie",
-      "aed": 42,
-      "z_godzinami_pct": 31,
+      "aed": 43,
+      "z_godzinami_pct": 30,
       "z_opisem_pct": 95,
-      "z_kontrola_pct": 52,
+      "z_kontrola_pct": 53,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1362,6 +1351,17 @@
       "z_godzinami_pct": 41,
       "z_opisem_pct": 85,
       "z_kontrola_pct": 45,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 47
+    },
+    {
+      "id": "216",
+      "powiat": "powiat strzyżowski",
+      "wojewodztwo": "podkarpackie",
+      "aed": 85,
+      "z_godzinami_pct": 41,
+      "z_opisem_pct": 98,
+      "z_kontrola_pct": 28,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 47
     },
@@ -2213,6 +2213,17 @@
       "indeks_gotowosci": 45
     },
     {
+      "id": "123",
+      "powiat": "powiat hrubieszowski",
+      "wojewodztwo": "lubelskie",
+      "aed": 16,
+      "z_godzinami_pct": 38,
+      "z_opisem_pct": 81,
+      "z_kontrola_pct": 44,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 45
+    },
+    {
       "id": "261",
       "powiat": "powiat wysokomazowiecki",
       "wojewodztwo": "podlaskie",
@@ -2348,10 +2359,10 @@
       "id": "349",
       "powiat": "powiat brzozowski",
       "wojewodztwo": "podkarpackie",
-      "aed": 40,
-      "z_godzinami_pct": 35,
+      "aed": 41,
+      "z_godzinami_pct": 34,
       "z_opisem_pct": 100,
-      "z_kontrola_pct": 18,
+      "z_kontrola_pct": 20,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 44
     },
@@ -2488,17 +2499,6 @@
       "indeks_gotowosci": 44
     },
     {
-      "id": "123",
-      "powiat": "powiat hrubieszowski",
-      "wojewodztwo": "lubelskie",
-      "aed": 14,
-      "z_godzinami_pct": 43,
-      "z_opisem_pct": 79,
-      "z_kontrola_pct": 36,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 44
-    },
-    {
       "id": "2",
       "powiat": "powiat łosicki",
       "wojewodztwo": "mazowieckie",
@@ -2554,6 +2554,17 @@
       "indeks_gotowosci": 43
     },
     {
+      "id": "259",
+      "powiat": "powiat Gorzów Wielkopolski",
+      "wojewodztwo": "lubuskie",
+      "aed": 46,
+      "z_godzinami_pct": 33,
+      "z_opisem_pct": 98,
+      "z_kontrola_pct": 20,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 43
+    },
+    {
       "id": "96",
       "powiat": "powiat żniński",
       "wojewodztwo": "kujawsko-pomorskie",
@@ -2561,17 +2572,6 @@
       "z_godzinami_pct": 16,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 53,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 43
-    },
-    {
-      "id": "259",
-      "powiat": "powiat Gorzów Wielkopolski",
-      "wojewodztwo": "lubuskie",
-      "aed": 44,
-      "z_godzinami_pct": 34,
-      "z_opisem_pct": 98,
-      "z_kontrola_pct": 16,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 43
     },
@@ -2605,6 +2605,17 @@
       "z_godzinami_pct": 35,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 25,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 43
+    },
+    {
+      "id": "287",
+      "powiat": "powiat sochaczewski",
+      "wojewodztwo": "mazowieckie",
+      "aed": 39,
+      "z_godzinami_pct": 26,
+      "z_opisem_pct": 87,
+      "z_kontrola_pct": 44,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 43
     },
@@ -2777,7 +2788,7 @@
       "id": "157",
       "powiat": "powiat Szczecin",
       "wojewodztwo": "zachodniopomorskie",
-      "aed": 168,
+      "aed": 169,
       "z_godzinami_pct": 38,
       "z_opisem_pct": 88,
       "z_kontrola_pct": 22,
@@ -3126,17 +3137,6 @@
       "indeks_gotowosci": 41
     },
     {
-      "id": "287",
-      "powiat": "powiat sochaczewski",
-      "wojewodztwo": "mazowieckie",
-      "aed": 32,
-      "z_godzinami_pct": 31,
-      "z_opisem_pct": 84,
-      "z_kontrola_pct": 31,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 41
-    },
-    {
       "id": "109",
       "powiat": "powiat lęborski",
       "wojewodztwo": "pomorskie",
@@ -3471,7 +3471,7 @@
       "powiat": "powiat gorzowski",
       "wojewodztwo": "lubuskie",
       "aed": 50,
-      "z_godzinami_pct": 20,
+      "z_godzinami_pct": 22,
       "z_opisem_pct": 84,
       "z_kontrola_pct": 38,
       "od_dysponentow_pct": 0,
@@ -3580,7 +3580,7 @@
       "id": "108",
       "powiat": "powiat Gdańsk",
       "wojewodztwo": "pomorskie",
-      "aed": 274,
+      "aed": 275,
       "z_godzinami_pct": 22,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 14,
@@ -3778,9 +3778,9 @@
       "id": "321",
       "powiat": "powiat świecki",
       "wojewodztwo": "kujawsko-pomorskie",
-      "aed": 36,
+      "aed": 37,
       "z_godzinami_pct": 14,
-      "z_opisem_pct": 94,
+      "z_opisem_pct": 95,
       "z_kontrola_pct": 22,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 37

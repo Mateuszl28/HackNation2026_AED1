@@ -2,6 +2,137 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-10T17:24:59.974Z",
+   "poprzednio": 18844,
+   "teraz": 18866,
+   "dodane": 24,
+   "usuniete": 2,
+   "zmienione": 13,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 12,
+    "dysponent": 2,
+    "nazwa": 2,
+    "dostepny_dla_wozkow": 1,
+    "opis_lokalizacji": 1,
+    "wewnatrz_budynku": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14472369718",
+      "nazwa": "AED: Na ścianie przy wejściu do budynku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14473105801",
+      "nazwa": "AED: OSO TWOERDZA",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14473105802",
+      "nazwa": "AED: GOSIR FRYSZTAK",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14473172501",
+      "nazwa": "AED: w korytarzu po lewej stronie, w czarnej kapsule",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14473321799",
+      "nazwa": "AED: w czarnej kapsule, przy wejściu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14474943901",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14475077101",
+      "nazwa": "AED: Na ścianie przy portierni WSSE",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14475098201",
+      "nazwa": "AED: Portiernia",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14447497801",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464424101",
+      "nazwa": "AED: Na parterze budynku, na ścianie",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11262825737",
+      "nazwa": "Politechnika Rzeszowska",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12398196001",
+      "nazwa": "Politechnika Rzeszowska",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13287735479",
+      "nazwa": "Politechnika Rzeszowska",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13287735481",
+      "nazwa": "Politechnika Rzeszowska",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13998549001",
+      "nazwa": "AED: W budynku przedszkola, na pierwszym piętrze",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464448602",
+      "nazwa": "AED: Na parterze, na ścianie",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14470333801",
+      "nazwa": "RKO-TIME (www.rko-time.pl)",
+      "pola": [
+       "dysponent",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-5204550820",
+      "nazwa": "Politechnika Rzeszowska",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-09T15:42:29.359Z",
    "poprzednio": 18829,
    "teraz": 18844,
