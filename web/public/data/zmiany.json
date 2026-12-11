@@ -2,6 +2,159 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-11T18:49:13.792Z",
+   "poprzednio": 18866,
+   "teraz": 18880,
+   "dodane": 17,
+   "usuniete": 3,
+   "zmienione": 16,
+   "zmiany_pol": {
+    "nazwa": 8,
+    "opis_lokalizacji": 8,
+    "godziny_dostepnosci": 6,
+    "dysponent": 5,
+    "dostep": 5,
+    "dlugosc_geograficzna": 5,
+    "szerokosc_geograficzna": 5,
+    "wewnatrz_budynku": 4,
+    "zdjecie_url": 2,
+    "data_ostatniej_kontroli": 1,
+    "uwagi": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14476929931",
+      "nazwa": "Ochotnicza Straż Pożarna w Porębach Kupieńskich",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14477138389",
+      "nazwa": "Ochotnicza Straż Pożarna w Nowym Narcie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14477172358",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14477319801",
+      "nazwa": "AED: kapsuła zewnętrzna na budynku remizy (na etapie montażu)",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14480519801",
+      "nazwa": "AED: Na ścianie na parterze przy dyżurce szkoły",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14480519802",
+      "nazwa": "AED: Na ścianie na drugim piętrze przy pokoju pedagogów",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14480626901",
+      "nazwa": "AED: Na ścianie przy wejściu Szkoły Podstawowej w Korzeniewie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14480632301",
+      "nazwa": "AED: Na ścianie remizy OSP Pastwa",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14419580601",
+      "nazwa": "AED: Segment Administracyjny na ścianie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464172302",
+      "nazwa": "Rezydencja Ambre",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14475077101",
+      "nazwa": "AED: Na ścianie przy portierni WSSE",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-12069904336",
+      "nazwa": "OSP Ponice",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765186",
+      "nazwa": "Ochotnicza Straż Pożarna w Jeżowem",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765187",
+      "nazwa": "Ochotnicza Straż Pożarna Cholewiana Góra",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098829005",
+      "nazwa": "Zespół Szkół w Jeżowem im. ks. Stanisława Staszica",
+      "pola": [
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12573734002",
+      "nazwa": "AED: Garaż przy biurze Nadleśnictwa Piotrków",
+      "pola": [
+       "dostep",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12951291301",
+      "nazwa": "AED: na prawo od wejścia do budynku szkoły",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13272919495",
+      "nazwa": "InPost",
+      "pola": [
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13576528460",
+      "nazwa": "AED: na ścianie, po lewej stronie przy wejściu do Kościoła",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-10T17:24:59.974Z",
    "poprzednio": 18844,
    "teraz": 18866,
