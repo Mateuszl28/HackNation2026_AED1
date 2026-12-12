@@ -1,12 +1,12 @@
 {
-  "data_wygenerowania": "2026-12-11",
+  "data_wygenerowania": "2026-12-12",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
       "wojewodztwo": "świętokrzyskie",
       "terc": "26",
-      "aed": 553,
-      "na_100_tys": 47,
+      "aed": 555,
+      "na_100_tys": 47.2,
       "z_godzinami_pct": 50,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 30,
@@ -18,8 +18,8 @@
     {
       "wojewodztwo": "wielkopolskie",
       "terc": "30",
-      "aed": 2307,
-      "na_100_tys": 66.3,
+      "aed": 2314,
+      "na_100_tys": 66.5,
       "z_godzinami_pct": 41,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 39,
@@ -31,8 +31,8 @@
     {
       "wojewodztwo": "łódzkie",
       "terc": "10",
-      "aed": 1023,
-      "na_100_tys": 42.8,
+      "aed": 1025,
+      "na_100_tys": 42.9,
       "z_godzinami_pct": 38,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 42,
@@ -44,7 +44,7 @@
     {
       "wojewodztwo": "dolnośląskie",
       "terc": "02",
-      "aed": 1783,
+      "aed": 1784,
       "na_100_tys": 62,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 93,
@@ -96,8 +96,8 @@
     {
       "wojewodztwo": "podkarpackie",
       "terc": "18",
-      "aed": 1338,
-      "na_100_tys": 64.3,
+      "aed": 1339,
+      "na_100_tys": 64.4,
       "z_godzinami_pct": 42,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 23,
@@ -122,8 +122,8 @@
     {
       "wojewodztwo": "mazowieckie",
       "terc": "14",
-      "aed": 2481,
-      "na_100_tys": 45,
+      "aed": 2485,
+      "na_100_tys": 45.1,
       "z_godzinami_pct": 35,
       "z_opisem_pct": 91,
       "z_kontrola_pct": 34,
@@ -135,8 +135,8 @@
     {
       "wojewodztwo": "małopolskie",
       "terc": "12",
-      "aed": 1733,
-      "na_100_tys": 50.5,
+      "aed": 1736,
+      "na_100_tys": 50.6,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 35,
@@ -187,7 +187,7 @@
     {
       "wojewodztwo": "pomorskie",
       "terc": "22",
-      "aed": 1181,
+      "aed": 1182,
       "na_100_tys": 50.1,
       "z_godzinami_pct": 32,
       "z_opisem_pct": 92,

@@ -2,6 +2,116 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-12T17:29:57.652Z",
+   "poprzednio": 18880,
+   "teraz": 18901,
+   "dodane": 21,
+   "usuniete": 0,
+   "zmienione": 5,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 3,
+    "opis_lokalizacji": 2,
+    "dlugosc_geograficzna": 2,
+    "szerokosc_geograficzna": 2,
+    "dysponent": 2,
+    "nazwa": 2,
+    "dostep": 1,
+    "telefon_kontaktowy": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14481989013",
+      "nazwa": "AED: obok wejścia A do budynku szkoły, na blaszaku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482041240",
+      "nazwa": "Dom Pomocy Społecznej w Krakowie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482041241",
+      "nazwa": "Dom Pomocy Społecznej w Krakowie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482263199",
+      "nazwa": "AED: Na filarze w holu naprzeciwko Jula",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482285599",
+      "nazwa": "Wodociągi Kieleckie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482383406",
+      "nazwa": "AED: dyżurka pielęgniarek",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482427254",
+      "nazwa": "Sąd Rejonowy w Radomsku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14482463501",
+      "nazwa": "AED: kapsuła zewnętrzna na budynku remizy",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10296987309",
+      "nazwa": "Wydział Medyczny. Collegium Medicum UKSW",
+      "pola": [
+       "dostep",
+       "godziny_dostepnosci",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13065580201",
+      "nazwa": "AED: Na ścianie z prawej strony wejścia do remizy",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13069782176",
+      "nazwa": "AED: pomiędzy bramami garażowymi",
+      "pola": [
+       "telefon_kontaktowy"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14219291001",
+      "nazwa": "OSP Maszkowice",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9555685617",
+      "nazwa": "Powiatowy Urząd Pracy w Kępnie",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-11T18:49:13.792Z",
    "poprzednio": 18866,
    "teraz": 18880,
