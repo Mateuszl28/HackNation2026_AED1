@@ -2,6 +2,61 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-13T16:48:15.478Z",
+   "poprzednio": 18901,
+   "teraz": 18907,
+   "dodane": 6,
+   "usuniete": 0,
+   "zmienione": 1,
+   "zmiany_pol": {
+    "opis_lokalizacji": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14484755413",
+      "nazwa": "Ochotnicza Straż Pożarna w Podgrodziu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14484791076",
+      "nazwa": "OSP Myczków",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14485371382",
+      "nazwa": "Agencja Restrukturyzacji i Modernizacji Rolnictwa",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14485537461",
+      "nazwa": "Wesoła Kraina",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14485898302",
+      "nazwa": "AED: Budynek OSP na wyposażeniu ratowników",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14486110801",
+      "nazwa": "OSP Bilczyce",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-13540279014",
+      "nazwa": "OSP Podgrodzie",
+      "pola": [
+       "opis_lokalizacji"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-12T17:29:57.652Z",
    "poprzednio": 18880,
    "teraz": 18901,
