@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-13",
+  "data_wygenerowania": "2026-12-14",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -44,8 +44,8 @@
     {
       "wojewodztwo": "dolnośląskie",
       "terc": "02",
-      "aed": 1784,
-      "na_100_tys": 62,
+      "aed": 1786,
+      "na_100_tys": 62.1,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 47,
@@ -70,8 +70,8 @@
     {
       "wojewodztwo": "zachodniopomorskie",
       "terc": "32",
-      "aed": 1026,
-      "na_100_tys": 62.3,
+      "aed": 1028,
+      "na_100_tys": 62.5,
       "z_godzinami_pct": 48,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 28,
@@ -83,9 +83,9 @@
     {
       "wojewodztwo": "lubelskie",
       "terc": "06",
-      "aed": 744,
-      "na_100_tys": 36.5,
-      "z_godzinami_pct": 44,
+      "aed": 746,
+      "na_100_tys": 36.6,
+      "z_godzinami_pct": 45,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 25,
       "od_dysponentow_pct": 0,
@@ -96,7 +96,7 @@
     {
       "wojewodztwo": "podkarpackie",
       "terc": "18",
-      "aed": 1341,
+      "aed": 1342,
       "na_100_tys": 64.5,
       "z_godzinami_pct": 42,
       "z_opisem_pct": 95,
@@ -109,8 +109,8 @@
     {
       "wojewodztwo": "śląskie",
       "terc": "24",
-      "aed": 1760,
-      "na_100_tys": 40.5,
+      "aed": 1766,
+      "na_100_tys": 40.6,
       "z_godzinami_pct": 38,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 34,
@@ -122,7 +122,7 @@
     {
       "wojewodztwo": "mazowieckie",
       "terc": "14",
-      "aed": 2485,
+      "aed": 2486,
       "na_100_tys": 45.1,
       "z_godzinami_pct": 35,
       "z_opisem_pct": 91,
@@ -135,8 +135,8 @@
     {
       "wojewodztwo": "małopolskie",
       "terc": "12",
-      "aed": 1737,
-      "na_100_tys": 50.6,
+      "aed": 1739,
+      "na_100_tys": 50.7,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 35,
@@ -161,8 +161,8 @@
     {
       "wojewodztwo": "kujawsko-pomorskie",
       "terc": "04",
-      "aed": 826,
-      "na_100_tys": 41.2,
+      "aed": 828,
+      "na_100_tys": 41.3,
       "z_godzinami_pct": 28,
       "z_opisem_pct": 88,
       "z_kontrola_pct": 41,
@@ -174,8 +174,8 @@
     {
       "wojewodztwo": "lubuskie",
       "terc": "08",
-      "aed": 584,
-      "na_100_tys": 59.9,
+      "aed": 585,
+      "na_100_tys": 60,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 40,
