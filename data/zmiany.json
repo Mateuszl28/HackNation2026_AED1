@@ -2,6 +2,170 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-15T22:20:12.787Z",
+   "poprzednio": 18926,
+   "teraz": 18963,
+   "dodane": 38,
+   "usuniete": 1,
+   "zmienione": 47,
+   "zmiany_pol": {
+    "nazwa": 29,
+    "opis_lokalizacji": 29,
+    "dysponent": 28,
+    "godziny_dostepnosci": 25,
+    "wewnatrz_budynku": 9,
+    "dlugosc_geograficzna": 7,
+    "szerokosc_geograficzna": 7,
+    "uwagi": 5,
+    "kondygnacja": 5,
+    "dostep": 5,
+    "zdjecie_url": 3,
+    "data_ostatniej_kontroli": 3
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14490988701",
+      "nazwa": "AED: Wejście od strony ulicy Armii Krajowej",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491679701",
+      "nazwa": "AED: Przy drzwiach PSP",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491783101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491784701",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491788701",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491797101",
+      "nazwa": "AED: Przy wejściu wewnątrz budynku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491857101",
+      "nazwa": "Uniwersytet Rzeszowski",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14491879001",
+      "nazwa": "Uniwersytet Rzeszowski",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-12725487804",
+      "nazwa": "Politechnika Rzeszowska",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11027836505",
+      "nazwa": "Uniwersytet Rzeszowski",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11409521104",
+      "nazwa": "Ochotnicza Straż Pożarna w Wólce Tanewskiej",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11445992461",
+      "nazwa": "Zespół Szkół im. gen. Władysława Sikorskiego",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765183",
+      "nazwa": "Komenda Powiatowa Państwowej Straży Pożarnej w Nisku",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna",
+       "uwagi",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765184",
+      "nazwa": "Komenda Powiatowa Państwowej Straży Pożarnej w Nisku",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "uwagi",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765185",
+      "nazwa": "Komenda Powiatowa Państwowej Straży Pożarnej w Nisku",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "uwagi",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765186",
+      "nazwa": "Ochotnicza Straż Pożarna w Jeżowem",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna",
+       "uwagi"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12098765188",
+      "nazwa": "Ochotnicza Straż Pożarna w Krzeszowie",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna",
+       "uwagi",
+       "wewnatrz_budynku"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-14T18:07:15.385Z",
    "poprzednio": 18907,
    "teraz": 18926,
