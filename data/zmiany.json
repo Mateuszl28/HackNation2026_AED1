@@ -2,6 +2,145 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-16T13:48:53.464Z",
+   "poprzednio": 18963,
+   "teraz": 18992,
+   "dodane": 29,
+   "usuniete": 0,
+   "zmienione": 12,
+   "zmiany_pol": {
+    "nazwa": 4,
+    "dlugosc_geograficzna": 4,
+    "data_ostatniej_kontroli": 3,
+    "zdjecie_url": 3,
+    "dysponent": 3,
+    "godziny_dostepnosci": 3,
+    "szerokosc_geograficzna": 3,
+    "opis_lokalizacji": 2,
+    "wewnatrz_budynku": 2,
+    "kondygnacja": 1,
+    "dostep": 1,
+    "telefon_kontaktowy": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14493657607",
+      "nazwa": "Kuratorium Oświaty w Krakowie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14493657609",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14494564301",
+      "nazwa": "AED: Na budynku OSP Mników",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14494971501",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495165401",
+      "nazwa": "Impuls Life",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495165502",
+      "nazwa": "Stowarzyszenie GIT",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495174201",
+      "nazwa": "AED: CAS wewnątrz budynku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495177901",
+      "nazwa": "przedszkole",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10877346186",
+      "nazwa": "Ochotnicza Straż Pożarna w Rudotłowicach",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-11816239081",
+      "nazwa": "AED: na ścianie pomiędzy wejściami do toalet",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12428083602",
+      "nazwa": "OSP Brójce",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "kondygnacja",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12605562809",
+      "nazwa": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13540279014",
+      "nazwa": "Ochotnicza Straż Pożarna w Podgrodziu",
+      "pola": [
+       "dostep",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13766218901",
+      "nazwa": "AED: Ściana przy punkcie Informacji",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14445075101",
+      "nazwa": "Stowarzyszenie GIT",
+      "pola": [
+       "dysponent",
+       "nazwa",
+       "telefon_kontaktowy"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14464014201",
+      "nazwa": "AED: po prawej stronie od drzwi wejściowych",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-15T22:20:12.787Z",
    "poprzednio": 18926,
    "teraz": 18963,

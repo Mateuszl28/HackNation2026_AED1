@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-15",
+  "data_wygenerowania": "2026-12-16",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -57,9 +57,9 @@
     {
       "wojewodztwo": "podkarpackie",
       "terc": "18",
-      "aed": 1357,
-      "na_100_tys": 65.2,
-      "z_godzinami_pct": 44,
+      "aed": 1363,
+      "na_100_tys": 65.5,
+      "z_godzinami_pct": 45,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 23,
       "od_dysponentow_pct": 3,
@@ -83,8 +83,8 @@
     {
       "wojewodztwo": "zachodniopomorskie",
       "terc": "32",
-      "aed": 1029,
-      "na_100_tys": 62.5,
+      "aed": 1030,
+      "na_100_tys": 62.6,
       "z_godzinami_pct": 48,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 28,
@@ -96,8 +96,8 @@
     {
       "wojewodztwo": "lubelskie",
       "terc": "06",
-      "aed": 747,
-      "na_100_tys": 36.6,
+      "aed": 756,
+      "na_100_tys": 37.1,
       "z_godzinami_pct": 45,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 25,
@@ -109,8 +109,8 @@
     {
       "wojewodztwo": "śląskie",
       "terc": "24",
-      "aed": 1767,
-      "na_100_tys": 40.6,
+      "aed": 1769,
+      "na_100_tys": 40.7,
       "z_godzinami_pct": 39,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 34,
@@ -122,7 +122,7 @@
     {
       "wojewodztwo": "mazowieckie",
       "terc": "14",
-      "aed": 2493,
+      "aed": 2494,
       "na_100_tys": 45.2,
       "z_godzinami_pct": 35,
       "z_opisem_pct": 91,
@@ -135,8 +135,8 @@
     {
       "wojewodztwo": "małopolskie",
       "terc": "12",
-      "aed": 1740,
-      "na_100_tys": 50.7,
+      "aed": 1745,
+      "na_100_tys": 50.9,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 35,
@@ -174,9 +174,9 @@
     {
       "wojewodztwo": "lubuskie",
       "terc": "08",
-      "aed": 585,
-      "na_100_tys": 60,
-      "z_godzinami_pct": 25,
+      "aed": 590,
+      "na_100_tys": 60.5,
+      "z_godzinami_pct": 26,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 40,
       "od_dysponentow_pct": 0,

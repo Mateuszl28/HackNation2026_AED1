@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-15",
+  "data_wygenerowania": "2026-12-16",
   "powiaty": [
     {
       "id": "190",
@@ -200,6 +200,17 @@
       "indeks_gotowosci": 55
     },
     {
+      "id": "291",
+      "powiat": "powiat zamojski",
+      "wojewodztwo": "lubelskie",
+      "aed": 37,
+      "z_godzinami_pct": 65,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 27,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 55
+    },
+    {
       "id": "145",
       "powiat": "powiat białogardzki",
       "wojewodztwo": "zachodniopomorskie",
@@ -251,17 +262,6 @@
       "z_godzinami_pct": 81,
       "z_opisem_pct": 97,
       "z_kontrola_pct": 3,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 54
-    },
-    {
-      "id": "291",
-      "powiat": "powiat zamojski",
-      "wojewodztwo": "lubelskie",
-      "aed": 33,
-      "z_godzinami_pct": 61,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 30,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 54
     },
@@ -552,6 +552,17 @@
       "indeks_gotowosci": 51
     },
     {
+      "id": "116",
+      "powiat": "powiat stalowowolski",
+      "wojewodztwo": "podkarpackie",
+      "aed": 50,
+      "z_godzinami_pct": 58,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 16,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 51
+    },
+    {
       "id": "49",
       "powiat": "powiat raciborski",
       "wojewodztwo": "śląskie",
@@ -750,6 +761,17 @@
       "indeks_gotowosci": 50
     },
     {
+      "id": "128",
+      "powiat": "powiat Zamość",
+      "wojewodztwo": "lubelskie",
+      "aed": 24,
+      "z_godzinami_pct": 67,
+      "z_opisem_pct": 92,
+      "z_kontrola_pct": 13,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 50
+    },
+    {
       "id": "133",
       "powiat": "powiat krośnieński",
       "wojewodztwo": "lubuskie",
@@ -937,17 +959,6 @@
       "indeks_gotowosci": 49
     },
     {
-      "id": "116",
-      "powiat": "powiat stalowowolski",
-      "wojewodztwo": "podkarpackie",
-      "aed": 44,
-      "z_godzinami_pct": 52,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 18,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 49
-    },
-    {
       "id": "67",
       "powiat": "powiat Przemyśl",
       "wojewodztwo": "podkarpackie",
@@ -1109,6 +1120,17 @@
       "z_godzinami_pct": 32,
       "z_opisem_pct": 96,
       "z_kontrola_pct": 50,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 48
+    },
+    {
+      "id": "134",
+      "powiat": "powiat dębicki",
+      "wojewodztwo": "podkarpackie",
+      "aed": 54,
+      "z_godzinami_pct": 48,
+      "z_opisem_pct": 94,
+      "z_kontrola_pct": 26,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1432,17 +1454,6 @@
       "indeks_gotowosci": 47
     },
     {
-      "id": "134",
-      "powiat": "powiat dębicki",
-      "wojewodztwo": "podkarpackie",
-      "aed": 54,
-      "z_godzinami_pct": 44,
-      "z_opisem_pct": 94,
-      "z_kontrola_pct": 26,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 47
-    },
-    {
       "id": "179",
       "powiat": "powiat złotowski",
       "wojewodztwo": "wielkopolskie",
@@ -1619,17 +1630,6 @@
       "indeks_gotowosci": 47
     },
     {
-      "id": "128",
-      "powiat": "powiat Zamość",
-      "wojewodztwo": "lubelskie",
-      "aed": 19,
-      "z_godzinami_pct": 58,
-      "z_opisem_pct": 89,
-      "z_kontrola_pct": 16,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 47
-    },
-    {
       "id": "175",
       "powiat": "powiat łódzki wschodni",
       "wojewodztwo": "łódzkie",
@@ -1652,17 +1652,6 @@
       "indeks_gotowosci": 47
     },
     {
-      "id": "130",
-      "powiat": "powiat krakowski",
-      "wojewodztwo": "małopolskie",
-      "aed": 180,
-      "z_godzinami_pct": 36,
-      "z_opisem_pct": 92,
-      "z_kontrola_pct": 36,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 46
-    },
-    {
       "id": "149",
       "powiat": "powiat Katowice",
       "wojewodztwo": "śląskie",
@@ -1677,8 +1666,8 @@
       "id": "374",
       "powiat": "powiat wadowicki",
       "wojewodztwo": "małopolskie",
-      "aed": 94,
-      "z_godzinami_pct": 29,
+      "aed": 95,
+      "z_godzinami_pct": 28,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 43,
       "od_dysponentow_pct": 0,
@@ -2048,6 +2037,17 @@
       "indeks_gotowosci": 46
     },
     {
+      "id": "130",
+      "powiat": "powiat krakowski",
+      "wojewodztwo": "małopolskie",
+      "aed": 182,
+      "z_godzinami_pct": 35,
+      "z_opisem_pct": 92,
+      "z_kontrola_pct": 36,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 45
+    },
+    {
       "id": "310",
       "powiat": "powiat olsztyński",
       "wojewodztwo": "warmińsko-mazurskie",
@@ -2132,6 +2132,17 @@
       "z_godzinami_pct": 17,
       "z_opisem_pct": 91,
       "z_kontrola_pct": 63,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 45
+    },
+    {
+      "id": "75",
+      "powiat": "powiat międzyrzecki",
+      "wojewodztwo": "lubuskie",
+      "aed": 43,
+      "z_godzinami_pct": 26,
+      "z_opisem_pct": 88,
+      "z_kontrola_pct": 53,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2374,17 +2385,6 @@
       "z_godzinami_pct": 35,
       "z_opisem_pct": 98,
       "z_kontrola_pct": 19,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 44
-    },
-    {
-      "id": "75",
-      "powiat": "powiat międzyrzecki",
-      "wojewodztwo": "lubuskie",
-      "aed": 42,
-      "z_godzinami_pct": 21,
-      "z_opisem_pct": 88,
-      "z_kontrola_pct": 55,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 44
     },
@@ -2799,7 +2799,7 @@
       "id": "14",
       "powiat": "powiat Kraków",
       "wojewodztwo": "małopolskie",
-      "aed": 359,
+      "aed": 361,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 39,
@@ -2810,10 +2810,10 @@
       "id": "157",
       "powiat": "powiat Szczecin",
       "wojewodztwo": "zachodniopomorskie",
-      "aed": 169,
+      "aed": 170,
       "z_godzinami_pct": 38,
       "z_opisem_pct": 88,
-      "z_kontrola_pct": 22,
+      "z_kontrola_pct": 23,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 42
     },
@@ -3283,10 +3283,10 @@
       "id": "206",
       "powiat": "powiat pszczyński",
       "wojewodztwo": "śląskie",
-      "aed": 48,
-      "z_godzinami_pct": 21,
+      "aed": 50,
+      "z_godzinami_pct": 20,
       "z_opisem_pct": 90,
-      "z_kontrola_pct": 31,
+      "z_kontrola_pct": 36,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 40
     },
@@ -3386,6 +3386,17 @@
       "z_godzinami_pct": 29,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 14,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 40
+    },
+    {
+      "id": "120",
+      "powiat": "powiat siedlecki",
+      "wojewodztwo": "mazowieckie",
+      "aed": 18,
+      "z_godzinami_pct": 17,
+      "z_opisem_pct": 94,
+      "z_kontrola_pct": 33,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 40
     },
@@ -3540,17 +3551,6 @@
       "z_godzinami_pct": 22,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 11,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 39
-    },
-    {
-      "id": "120",
-      "powiat": "powiat siedlecki",
-      "wojewodztwo": "mazowieckie",
-      "aed": 17,
-      "z_godzinami_pct": 18,
-      "z_opisem_pct": 94,
-      "z_kontrola_pct": 29,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 39
     },
@@ -3973,6 +3973,17 @@
       "indeks_gotowosci": 36
     },
     {
+      "id": "105",
+      "powiat": "powiat Zielona Góra",
+      "wojewodztwo": "lubuskie",
+      "aed": 85,
+      "z_godzinami_pct": 24,
+      "z_opisem_pct": 85,
+      "z_kontrola_pct": 11,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 35
+    },
+    {
       "id": "15",
       "powiat": "powiat zgierski",
       "wojewodztwo": "łódzkie",
@@ -4068,17 +4079,6 @@
       "z_godzinami_pct": 40,
       "z_opisem_pct": 63,
       "z_kontrola_pct": 16,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 34
-    },
-    {
-      "id": "105",
-      "powiat": "powiat Zielona Góra",
-      "wojewodztwo": "lubuskie",
-      "aed": 81,
-      "z_godzinami_pct": 21,
-      "z_opisem_pct": 84,
-      "z_kontrola_pct": 11,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 34
     },
