@@ -2,6 +2,106 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-17T09:00:10.628Z",
+   "poprzednio": 18992,
+   "teraz": 18998,
+   "dodane": 7,
+   "usuniete": 1,
+   "zmienione": 5,
+   "zmiany_pol": {
+    "opis_lokalizacji": 2,
+    "zdjecie_url": 2,
+    "data_ostatniej_kontroli": 1,
+    "nazwa": 1,
+    "telefon_kontaktowy": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14496057101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14496170101",
+      "nazwa": "AED: Na frontowej ścianie budynku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14497312401",
+      "nazwa": "AED: Budynek ośrodka kultury",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14497738101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14497743201",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498121001",
+      "nazwa": "AED: Biuro ochrony",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498214201",
+      "nazwa": "AED: Na ścianie OSP",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14491995201",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11134764458",
+      "nazwa": "Karkonoski Park Narodowy",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12621077304",
+      "nazwa": "AED: wall_mounted",
+      "pola": [
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495591001",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495866101",
+      "nazwa": "MZK",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-8070887435",
+      "nazwa": "OSP Łupawa",
+      "pola": [
+       "telefon_kontaktowy"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-16T13:48:53.464Z",
    "poprzednio": 18963,
    "teraz": 18992,
