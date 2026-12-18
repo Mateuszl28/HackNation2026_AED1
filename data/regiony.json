@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-17",
+  "data_wygenerowania": "2026-12-18",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -18,8 +18,8 @@
     {
       "wojewodztwo": "wielkopolskie",
       "terc": "30",
-      "aed": 2320,
-      "na_100_tys": 66.7,
+      "aed": 2325,
+      "na_100_tys": 66.8,
       "z_godzinami_pct": 41,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 39,
@@ -31,9 +31,9 @@
     {
       "wojewodztwo": "łódzkie",
       "terc": "10",
-      "aed": 1025,
-      "na_100_tys": 42.9,
-      "z_godzinami_pct": 38,
+      "aed": 1027,
+      "na_100_tys": 43,
+      "z_godzinami_pct": 37,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 42,
       "od_dysponentow_pct": 0,
@@ -44,8 +44,8 @@
     {
       "wojewodztwo": "dolnośląskie",
       "terc": "02",
-      "aed": 1788,
-      "na_100_tys": 62.1,
+      "aed": 1790,
+      "na_100_tys": 62.2,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 47,
@@ -57,8 +57,8 @@
     {
       "wojewodztwo": "podkarpackie",
       "terc": "18",
-      "aed": 1363,
-      "na_100_tys": 65.5,
+      "aed": 1365,
+      "na_100_tys": 65.6,
       "z_godzinami_pct": 45,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 23,
@@ -109,8 +109,8 @@
     {
       "wojewodztwo": "śląskie",
       "terc": "24",
-      "aed": 1771,
-      "na_100_tys": 40.7,
+      "aed": 1773,
+      "na_100_tys": 40.8,
       "z_godzinami_pct": 39,
       "z_opisem_pct": 93,
       "z_kontrola_pct": 34,

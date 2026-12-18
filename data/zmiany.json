@@ -2,6 +2,130 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-18T08:57:59.825Z",
+   "poprzednio": 18998,
+   "teraz": 19011,
+   "dodane": 13,
+   "usuniete": 0,
+   "zmienione": 39,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 34,
+    "dlugosc_geograficzna": 2,
+    "szerokosc_geograficzna": 2,
+    "dostep": 1,
+    "data_ostatniej_kontroli": 1,
+    "nazwa": 1,
+    "opis_lokalizacji": 1,
+    "telefon_kontaktowy": 1,
+    "wewnatrz_budynku": 1,
+    "zdjecie_url": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14498318801",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498553801",
+      "nazwa": "AED: na wyposażeniu samochodu ratowniczego",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498655901",
+      "nazwa": "AED: Kryta Pływalnia w Jaśle",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498669001",
+      "nazwa": "AED: Hala Sportowa MOSiR - pomieszczenie administracyjne",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498892401",
+      "nazwa": "AED: OSP Żelazowice",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14498894301",
+      "nazwa": "AED: OSP Żelazowice",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14499005901",
+      "nazwa": "AED: Przy wejściu do budynku po lewej stronie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14499019502",
+      "nazwa": "AED: Miedzyswiec przedszkole",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10157255701",
+      "nazwa": "Sąd Rejonowy w Szamotułach",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10291138334",
+      "nazwa": "Parafia Biegonice",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10311570105",
+      "nazwa": "Urząd Miejski w Krobi",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10576032741",
+      "nazwa": "AED: Stacja diagnostyczna (SKP)- BIURO",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10604693856",
+      "nazwa": "Urząd Miejski w Krobi",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10604712993",
+      "nazwa": "Urząd Miejski w Krobi",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10604725310",
+      "nazwa": "Urząd Miejski w Krobi",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-10604728361",
+      "nazwa": "Urząd Miejski w Krobi",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-17T09:00:10.628Z",
    "poprzednio": 18992,
    "teraz": 18998,
