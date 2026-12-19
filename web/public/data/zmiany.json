@@ -2,6 +2,94 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-19T08:45:22.385Z",
+   "poprzednio": 19011,
+   "teraz": 19034,
+   "dodane": 23,
+   "usuniete": 0,
+   "zmienione": 3,
+   "zmiany_pol": {
+    "zdjecie_url": 2,
+    "dlugosc_geograficzna": 1,
+    "szerokosc_geograficzna": 1,
+    "data_ostatniej_kontroli": 1,
+    "nazwa": 1,
+    "opis_lokalizacji": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14501240202",
+      "nazwa": "AED: DEFIBRYLATOR AED W BUDYNKU SZKOŁY NR 34 PRZY DYŻURCE",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501291701",
+      "nazwa": "AED: Przed głównym wejściem do Szkoły Podstawowej nr 6",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501303001",
+      "nazwa": "AED: Przy ogrodzeniu Szkoły Podstawowej nr 4",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501318101",
+      "nazwa": "Dowódca Ochrony obiektu",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501405501",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501406101",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501406401",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14501407501",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-14491967101",
+      "nazwa": "Uniwersytet Rzeszowski",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14495520001",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14496170101",
+      "nazwa": "AED: Na frontowej ścianie budynku OSP Jankowice",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji",
+       "zdjecie_url"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-18T08:57:59.825Z",
    "poprzednio": 18998,
    "teraz": 19011,
