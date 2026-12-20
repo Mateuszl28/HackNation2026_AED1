@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-19",
+  "data_wygenerowania": "2026-12-20",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -18,8 +18,8 @@
     {
       "wojewodztwo": "wielkopolskie",
       "terc": "30",
-      "aed": 2336,
-      "na_100_tys": 67.1,
+      "aed": 2337,
+      "na_100_tys": 67.2,
       "z_godzinami_pct": 41,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 39,
@@ -31,8 +31,8 @@
     {
       "wojewodztwo": "łódzkie",
       "terc": "10",
-      "aed": 1027,
-      "na_100_tys": 43,
+      "aed": 1030,
+      "na_100_tys": 43.1,
       "z_godzinami_pct": 37,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 42,

@@ -2,6 +2,57 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-20T08:49:49.213Z",
+   "poprzednio": 19034,
+   "teraz": 19038,
+   "dodane": 4,
+   "usuniete": 0,
+   "zmienione": 1,
+   "zmiany_pol": {
+    "data_ostatniej_kontroli": 1,
+    "dostep": 1,
+    "opis_lokalizacji": 1,
+    "wewnatrz_budynku": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14503457401",
+      "nazwa": "AED: Szkoła Podstwowa w Mniszkowie",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14503760901",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14503771601",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14503872801",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10211780345",
+      "nazwa": "OSP Skrzynno",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-19T08:45:22.385Z",
    "poprzednio": 19011,
    "teraz": 19034,
