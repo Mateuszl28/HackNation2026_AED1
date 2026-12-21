@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-20",
+  "data_wygenerowania": "2026-12-21",
   "powiaty": [
     {
       "id": "190",
@@ -1091,6 +1091,17 @@
       "indeks_gotowosci": 48
     },
     {
+      "id": "1",
+      "powiat": "powiat ropczycko-sędziszowski",
+      "wojewodztwo": "podkarpackie",
+      "aed": 60,
+      "z_godzinami_pct": 47,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 20,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 48
+    },
+    {
       "id": "274",
       "powiat": "powiat policki",
       "wojewodztwo": "zachodniopomorskie",
@@ -1109,17 +1120,6 @@
       "z_godzinami_pct": 37,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 43,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "1",
-      "powiat": "powiat ropczycko-sędziszowski",
-      "wojewodztwo": "podkarpackie",
-      "aed": 59,
-      "z_godzinami_pct": 47,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 20,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1905,6 +1905,17 @@
       "indeks_gotowosci": 46
     },
     {
+      "id": "182",
+      "powiat": "powiat grodziski",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 36,
+      "z_godzinami_pct": 36,
+      "z_opisem_pct": 92,
+      "z_kontrola_pct": 36,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 46
+    },
+    {
       "id": "247",
       "powiat": "powiat augustowski",
       "wojewodztwo": "podlaskie",
@@ -2154,17 +2165,6 @@
       "z_godzinami_pct": 51,
       "z_opisem_pct": 89,
       "z_kontrola_pct": 14,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 45
-    },
-    {
-      "id": "182",
-      "powiat": "powiat grodziski",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 35,
-      "z_godzinami_pct": 37,
-      "z_opisem_pct": 91,
-      "z_kontrola_pct": 34,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },

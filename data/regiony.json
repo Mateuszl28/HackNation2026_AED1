@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-20",
+  "data_wygenerowania": "2026-12-21",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -18,7 +18,7 @@
     {
       "wojewodztwo": "wielkopolskie",
       "terc": "30",
-      "aed": 2337,
+      "aed": 2338,
       "na_100_tys": 67.2,
       "z_godzinami_pct": 41,
       "z_opisem_pct": 95,
@@ -57,7 +57,7 @@
     {
       "wojewodztwo": "podkarpackie",
       "terc": "18",
-      "aed": 1368,
+      "aed": 1369,
       "na_100_tys": 65.8,
       "z_godzinami_pct": 45,
       "z_opisem_pct": 95,

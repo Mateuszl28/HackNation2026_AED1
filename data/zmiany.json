@@ -2,6 +2,48 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-21T09:51:30.066Z",
+   "poprzednio": 19038,
+   "teraz": 19040,
+   "dodane": 2,
+   "usuniete": 0,
+   "zmienione": 2,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 2
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14504278979",
+      "nazwa": "OSP Bystrzyca",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14505651901",
+      "nazwa": "AED: kapsuła zewnętrzna na budynku remizy",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-13120991301",
+      "nazwa": "NEMO - Wodny Świat Dąbrowa Górnicza sp. z.o.o.",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14460557601",
+      "nazwa": "23 Wojskowy Szpital Uzdrowiskowo-Rehabilitacyjny SP ZOZ",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-20T08:49:49.213Z",
    "poprzednio": 19034,
    "teraz": 19038,
