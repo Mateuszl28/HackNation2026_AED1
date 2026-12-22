@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-21",
+  "data_wygenerowania": "2026-12-22",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -18,7 +18,7 @@
     {
       "wojewodztwo": "wielkopolskie",
       "terc": "30",
-      "aed": 2338,
+      "aed": 2339,
       "na_100_tys": 67.2,
       "z_godzinami_pct": 41,
       "z_opisem_pct": 95,
@@ -44,7 +44,7 @@
     {
       "wojewodztwo": "dolnośląskie",
       "terc": "02",
-      "aed": 1790,
+      "aed": 1789,
       "na_100_tys": 62.2,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 93,
@@ -70,8 +70,8 @@
     {
       "wojewodztwo": "podlaskie",
       "terc": "20",
-      "aed": 358,
-      "na_100_tys": 30.8,
+      "aed": 359,
+      "na_100_tys": 30.9,
       "z_godzinami_pct": 42,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 29,
@@ -135,8 +135,8 @@
     {
       "wojewodztwo": "małopolskie",
       "terc": "12",
-      "aed": 1746,
-      "na_100_tys": 50.9,
+      "aed": 1748,
+      "na_100_tys": 51,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 35,
@@ -148,8 +148,8 @@
     {
       "wojewodztwo": "opolskie",
       "terc": "16",
-      "aed": 479,
-      "na_100_tys": 50.7,
+      "aed": 480,
+      "na_100_tys": 50.8,
       "z_godzinami_pct": 34,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 27,
@@ -187,7 +187,7 @@
     {
       "wojewodztwo": "pomorskie",
       "terc": "22",
-      "aed": 1187,
+      "aed": 1188,
       "na_100_tys": 50.4,
       "z_godzinami_pct": 32,
       "z_opisem_pct": 92,

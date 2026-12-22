@@ -2,6 +2,144 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-22T09:40:11.840Z",
+   "poprzednio": 19040,
+   "teraz": 19045,
+   "dodane": 6,
+   "usuniete": 1,
+   "zmienione": 7,
+   "zmiany_pol": {
+    "dlugosc_geograficzna": 5,
+    "szerokosc_geograficzna": 5,
+    "godziny_dostepnosci": 3,
+    "dostep": 3,
+    "kondygnacja": 3,
+    "opis_lokalizacji": 3,
+    "data_ostatniej_kontroli": 2,
+    "dysponent": 1,
+    "nazwa": 1,
+    "telefon_kontaktowy": 1,
+    "wewnatrz_budynku": 1,
+    "dostepny_dla_wozkow": 1,
+    "zdjecie_url": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14505743901",
+      "nazwa": "AED: Szkolna 1, na wiacie śmietnikowej",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14506229302",
+      "nazwa": "AED: Na ścianie przed gl wejściem do budynku",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14506586590",
+      "nazwa": "AED: Next to the main entrance",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14506641393",
+      "nazwa": "AED: Na ogrodzeniu, po lewej od głównej furtki",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14506993101",
+      "nazwa": "AED: Na ścianie OSP",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14507919201",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14437150301",
+      "nazwa": "AED: Przy wejściu do budynku",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11349791669",
+      "nazwa": "Recepcja Browar Warka",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13120816401",
+      "nazwa": "Muzeum Miejskie ,,Sztygarka\"",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13584481301",
+      "nazwa": "Komenda Powiatowa Policji w Starachowicach",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dlugosc_geograficzna",
+       "dostep",
+       "dysponent",
+       "godziny_dostepnosci",
+       "kondygnacja",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14320632455",
+      "nazwa": "Ochotnicza Straż Pożarna w Paradyżu",
+      "pola": [
+       "dostep"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14503457401",
+      "nazwa": "AED: Szkoła Podstwowa w Mniszkowie",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9421610020",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dlugosc_geograficzna",
+       "dostep",
+       "godziny_dostepnosci",
+       "kondygnacja",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna",
+       "telefon_kontaktowy",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9945645803",
+      "nazwa": "Decathlon",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dostepny_dla_wozkow",
+       "kondygnacja",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna",
+       "zdjecie_url"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-21T09:51:30.066Z",
    "poprzednio": 19038,
    "teraz": 19040,
