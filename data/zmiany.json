@@ -2,6 +2,148 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-23T09:18:22.991Z",
+   "poprzednio": 19045,
+   "teraz": 19086,
+   "dodane": 43,
+   "usuniete": 2,
+   "zmienione": 15,
+   "zmiany_pol": {
+    "data_ostatniej_kontroli": 8,
+    "opis_lokalizacji": 8,
+    "nazwa": 6,
+    "zdjecie_url": 3,
+    "dostep": 2,
+    "godziny_dostepnosci": 2,
+    "dlugosc_geograficzna": 2,
+    "szerokosc_geograficzna": 2
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14508234801",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508310802",
+      "nazwa": "AED: Przy chodniku, na przeciwko kościoła",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508312501",
+      "nazwa": "AED: Na trawniku przu świetlicy",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508316401",
+      "nazwa": "AED: Przedszkole nr 52 - przedsionek przy wejściu głównym",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508500901",
+      "nazwa": "Ultranet",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508700802",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508918680",
+      "nazwa": "AED: On the wall of stand no. 20",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14508930741",
+      "nazwa": "AED: Po lewej stronie od wejścia do SP13",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-12541973788",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13959439401",
+      "nazwa": "AED: Pod wiatą targowiska na ul. Witosa",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-11027836505",
+      "nazwa": "Uniwersytet Rzeszowski",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dostep"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12059409001",
+      "nazwa": "Defibrylator AED",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12571258258",
+      "nazwa": "AED: szafka korytarz",
+      "pola": [
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12573734002",
+      "nazwa": "AED: Garaż przy Budynku biura Nadleśnictwa Piotrków",
+      "pola": [
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12987591902",
+      "nazwa": "AED: Defibrylator AED znajduje się na samochodzie strażackim",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13078249501",
+      "nazwa": "AED: Defibrylator AED znajduje się na samochodzie strażackim",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13605048201",
+      "nazwa": "AED: Wejście główne (ochrona) do hali magazynowej Kaufland",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13605051701",
+      "nazwa": "AED: Wejście główne do hali magazynowej Kaufland.",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-22T09:40:11.840Z",
    "poprzednio": 19040,
    "teraz": 19045,

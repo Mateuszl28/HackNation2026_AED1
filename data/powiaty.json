@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-22",
+  "data_wygenerowania": "2026-12-23",
   "powiaty": [
     {
       "id": "190",
@@ -160,9 +160,9 @@
       "powiat": "powiat ostrowski",
       "wojewodztwo": "wielkopolskie",
       "aed": 100,
-      "z_godzinami_pct": 48,
+      "z_godzinami_pct": 47,
       "z_opisem_pct": 100,
-      "z_kontrola_pct": 53,
+      "z_kontrola_pct": 52,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 55
     },
@@ -401,7 +401,7 @@
       "id": "260",
       "powiat": "powiat pilski",
       "wojewodztwo": "wielkopolskie",
-      "aed": 128,
+      "aed": 129,
       "z_godzinami_pct": 52,
       "z_opisem_pct": 96,
       "z_kontrola_pct": 37,
@@ -453,6 +453,17 @@
       "indeks_gotowosci": 52
     },
     {
+      "id": "326",
+      "powiat": "powiat suski",
+      "wojewodztwo": "małopolskie",
+      "aed": 53,
+      "z_godzinami_pct": 53,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 28,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 52
+    },
+    {
       "id": "193",
       "powiat": "powiat lubliniecki",
       "wojewodztwo": "śląskie",
@@ -492,7 +503,7 @@
       "aed": 147,
       "z_godzinami_pct": 63,
       "z_opisem_pct": 91,
-      "z_kontrola_pct": 22,
+      "z_kontrola_pct": 23,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 51
     },
@@ -500,10 +511,10 @@
       "id": "209",
       "powiat": "powiat rzeszowski",
       "wojewodztwo": "podkarpackie",
-      "aed": 97,
-      "z_godzinami_pct": 53,
+      "aed": 98,
+      "z_godzinami_pct": 52,
       "z_opisem_pct": 98,
-      "z_kontrola_pct": 28,
+      "z_kontrola_pct": 29,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 51
     },
@@ -537,17 +548,6 @@
       "z_godzinami_pct": 46,
       "z_opisem_pct": 98,
       "z_kontrola_pct": 37,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 51
-    },
-    {
-      "id": "326",
-      "powiat": "powiat suski",
-      "wojewodztwo": "małopolskie",
-      "aed": 52,
-      "z_godzinami_pct": 52,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 29,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 51
     },
@@ -588,10 +588,10 @@
       "id": "380",
       "powiat": "powiat koniński",
       "wojewodztwo": "wielkopolskie",
-      "aed": 42,
-      "z_godzinami_pct": 57,
+      "aed": 43,
+      "z_godzinami_pct": 56,
       "z_opisem_pct": 100,
-      "z_kontrola_pct": 21,
+      "z_kontrola_pct": 23,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 51
     },
@@ -643,7 +643,7 @@
       "id": "114",
       "powiat": "powiat Poznań",
       "wojewodztwo": "wielkopolskie",
-      "aed": 341,
+      "aed": 342,
       "z_godzinami_pct": 53,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 26,
@@ -728,6 +728,17 @@
       "indeks_gotowosci": 50
     },
     {
+      "id": "57",
+      "powiat": "powiat średzki",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 38,
+      "z_godzinami_pct": 47,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 32,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 50
+    },
+    {
       "id": "115",
       "powiat": "powiat Konin",
       "wojewodztwo": "wielkopolskie",
@@ -739,13 +750,13 @@
       "indeks_gotowosci": 50
     },
     {
-      "id": "57",
-      "powiat": "powiat średzki",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 37,
-      "z_godzinami_pct": 49,
-      "z_opisem_pct": 97,
-      "z_kontrola_pct": 30,
+      "id": "208",
+      "powiat": "powiat Sopot",
+      "wojewodztwo": "pomorskie",
+      "aed": 33,
+      "z_godzinami_pct": 70,
+      "z_opisem_pct": 82,
+      "z_kontrola_pct": 21,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 50
     },
@@ -753,10 +764,10 @@
       "id": "19",
       "powiat": "powiat ostrzeszowski",
       "wojewodztwo": "wielkopolskie",
-      "aed": 28,
-      "z_godzinami_pct": 54,
-      "z_opisem_pct": 89,
-      "z_kontrola_pct": 36,
+      "aed": 29,
+      "z_godzinami_pct": 52,
+      "z_opisem_pct": 90,
+      "z_kontrola_pct": 38,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 50
     },
@@ -874,7 +885,7 @@
       "id": "33",
       "powiat": "powiat Wrocław",
       "wojewodztwo": "dolnośląskie",
-      "aed": 659,
+      "aed": 660,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 67,
@@ -933,6 +944,17 @@
       "z_godzinami_pct": 39,
       "z_opisem_pct": 97,
       "z_kontrola_pct": 39,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 49
+    },
+    {
+      "id": "306",
+      "powiat": "powiat wrzesiński",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 57,
+      "z_godzinami_pct": 32,
+      "z_opisem_pct": 96,
+      "z_kontrola_pct": 51,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -1003,6 +1025,17 @@
       "indeks_gotowosci": 49
     },
     {
+      "id": "285",
+      "powiat": "powiat płocki",
+      "wojewodztwo": "mazowieckie",
+      "aed": 31,
+      "z_godzinami_pct": 19,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 68,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 49
+    },
+    {
       "id": "61",
       "powiat": "powiat kamiennogórski",
       "wojewodztwo": "dolnośląskie",
@@ -1010,17 +1043,6 @@
       "z_godzinami_pct": 38,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 55,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 49
-    },
-    {
-      "id": "285",
-      "powiat": "powiat płocki",
-      "wojewodztwo": "mazowieckie",
-      "aed": 28,
-      "z_godzinami_pct": 21,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 64,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 49
     },
@@ -1072,21 +1094,10 @@
       "id": "92",
       "powiat": "powiat wrocławski",
       "wojewodztwo": "dolnośląskie",
-      "aed": 144,
+      "aed": 145,
       "z_godzinami_pct": 28,
       "z_opisem_pct": 91,
       "z_kontrola_pct": 59,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "216",
-      "powiat": "powiat strzyżowski",
-      "wojewodztwo": "podkarpackie",
-      "aed": 86,
-      "z_godzinami_pct": 41,
-      "z_opisem_pct": 98,
-      "z_kontrola_pct": 29,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1131,17 +1142,6 @@
       "z_godzinami_pct": 37,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 43,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "306",
-      "powiat": "powiat wrzesiński",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 56,
-      "z_godzinami_pct": 32,
-      "z_opisem_pct": 96,
-      "z_kontrola_pct": 50,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1234,17 +1234,6 @@
       "indeks_gotowosci": 48
     },
     {
-      "id": "208",
-      "powiat": "powiat Sopot",
-      "wojewodztwo": "pomorskie",
-      "aed": 31,
-      "z_godzinami_pct": 65,
-      "z_opisem_pct": 81,
-      "z_kontrola_pct": 23,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
       "id": "262",
       "powiat": "powiat buski",
       "wojewodztwo": "świętokrzyskie",
@@ -1300,6 +1289,17 @@
       "indeks_gotowosci": 48
     },
     {
+      "id": "78",
+      "powiat": "powiat wągrowiecki",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 26,
+      "z_godzinami_pct": 35,
+      "z_opisem_pct": 96,
+      "z_kontrola_pct": 42,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 48
+    },
+    {
       "id": "288",
       "powiat": "powiat ciechanowski",
       "wojewodztwo": "mazowieckie",
@@ -1307,28 +1307,6 @@
       "z_godzinami_pct": 58,
       "z_opisem_pct": 92,
       "z_kontrola_pct": 15,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "78",
-      "powiat": "powiat wągrowiecki",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 24,
-      "z_godzinami_pct": 33,
-      "z_opisem_pct": 96,
-      "z_kontrola_pct": 46,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 48
-    },
-    {
-      "id": "139",
-      "powiat": "powiat starachowicki",
-      "wojewodztwo": "świętokrzyskie",
-      "aed": 20,
-      "z_godzinami_pct": 45,
-      "z_opisem_pct": 95,
-      "z_kontrola_pct": 30,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 48
     },
@@ -1443,6 +1421,17 @@
       "indeks_gotowosci": 47
     },
     {
+      "id": "216",
+      "powiat": "powiat strzyżowski",
+      "wojewodztwo": "podkarpackie",
+      "aed": 87,
+      "z_godzinami_pct": 40,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 29,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 47
+    },
+    {
       "id": "277",
       "powiat": "powiat tatrzański",
       "wojewodztwo": "małopolskie",
@@ -1487,6 +1476,17 @@
       "indeks_gotowosci": 47
     },
     {
+      "id": "179",
+      "powiat": "powiat złotowski",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 39,
+      "z_godzinami_pct": 31,
+      "z_opisem_pct": 97,
+      "z_kontrola_pct": 41,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 47
+    },
+    {
       "id": "26",
       "powiat": "powiat kolski",
       "wojewodztwo": "wielkopolskie",
@@ -1494,17 +1494,6 @@
       "z_godzinami_pct": 29,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 50,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 47
-    },
-    {
-      "id": "179",
-      "powiat": "powiat złotowski",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 38,
-      "z_godzinami_pct": 32,
-      "z_opisem_pct": 97,
-      "z_kontrola_pct": 39,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 47
     },
@@ -1652,6 +1641,17 @@
       "indeks_gotowosci": 47
     },
     {
+      "id": "139",
+      "powiat": "powiat starachowicki",
+      "wojewodztwo": "świętokrzyskie",
+      "aed": 21,
+      "z_godzinami_pct": 43,
+      "z_opisem_pct": 95,
+      "z_kontrola_pct": 29,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 47
+    },
+    {
       "id": "347",
       "powiat": "powiat poddębicki",
       "wojewodztwo": "łódzkie",
@@ -1721,10 +1721,10 @@
       "id": "146",
       "powiat": "powiat tarnogórski",
       "wojewodztwo": "śląskie",
-      "aed": 92,
-      "z_godzinami_pct": 21,
+      "aed": 93,
+      "z_godzinami_pct": 20,
       "z_opisem_pct": 97,
-      "z_kontrola_pct": 54,
+      "z_kontrola_pct": 55,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 46
     },
@@ -1784,6 +1784,17 @@
       "indeks_gotowosci": 46
     },
     {
+      "id": "29",
+      "powiat": "powiat słupecki",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 71,
+      "z_godzinami_pct": 18,
+      "z_opisem_pct": 87,
+      "z_kontrola_pct": 73,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 46
+    },
+    {
       "id": "200",
       "powiat": "powiat wodzisławski",
       "wojewodztwo": "śląskie",
@@ -1791,17 +1802,6 @@
       "z_godzinami_pct": 52,
       "z_opisem_pct": 83,
       "z_kontrola_pct": 28,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 46
-    },
-    {
-      "id": "29",
-      "powiat": "powiat słupecki",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 70,
-      "z_godzinami_pct": 19,
-      "z_opisem_pct": 87,
-      "z_kontrola_pct": 73,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 46
     },
@@ -2051,10 +2051,10 @@
       "id": "310",
       "powiat": "powiat olsztyński",
       "wojewodztwo": "warmińsko-mazurskie",
-      "aed": 86,
-      "z_godzinami_pct": 19,
+      "aed": 87,
+      "z_godzinami_pct": 18,
       "z_opisem_pct": 97,
-      "z_kontrola_pct": 53,
+      "z_kontrola_pct": 54,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2150,10 +2150,21 @@
       "id": "28",
       "powiat": "powiat rawicki",
       "wojewodztwo": "wielkopolskie",
-      "aed": 39,
+      "aed": 40,
       "z_godzinami_pct": 28,
-      "z_opisem_pct": 92,
-      "z_kontrola_pct": 44,
+      "z_opisem_pct": 93,
+      "z_kontrola_pct": 45,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 45
+    },
+    {
+      "id": "263",
+      "powiat": "powiat śremski",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 36,
+      "z_godzinami_pct": 19,
+      "z_opisem_pct": 89,
+      "z_kontrola_pct": 64,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2165,17 +2176,6 @@
       "z_godzinami_pct": 51,
       "z_opisem_pct": 89,
       "z_kontrola_pct": 14,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 45
-    },
-    {
-      "id": "263",
-      "powiat": "powiat śremski",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 35,
-      "z_godzinami_pct": 20,
-      "z_opisem_pct": 89,
-      "z_kontrola_pct": 63,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2202,6 +2202,17 @@
       "indeks_gotowosci": 45
     },
     {
+      "id": "265",
+      "powiat": "powiat turecki",
+      "wojewodztwo": "wielkopolskie",
+      "aed": 31,
+      "z_godzinami_pct": 6,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 65,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 45
+    },
+    {
       "id": "48",
       "powiat": "powiat tucholski",
       "wojewodztwo": "kujawsko-pomorskie",
@@ -2220,17 +2231,6 @@
       "z_godzinami_pct": 43,
       "z_opisem_pct": 87,
       "z_kontrola_pct": 30,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 45
-    },
-    {
-      "id": "265",
-      "powiat": "powiat turecki",
-      "wojewodztwo": "wielkopolskie",
-      "aed": 30,
-      "z_godzinami_pct": 7,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 63,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2264,6 +2264,17 @@
       "z_godzinami_pct": 36,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 23,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 45
+    },
+    {
+      "id": "127",
+      "powiat": "powiat rycki",
+      "wojewodztwo": "lubelskie",
+      "aed": 19,
+      "z_godzinami_pct": 32,
+      "z_opisem_pct": 100,
+      "z_kontrola_pct": 26,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 45
     },
@@ -2447,10 +2458,10 @@
       "id": "253",
       "powiat": "powiat grójecki",
       "wojewodztwo": "mazowieckie",
-      "aed": 31,
+      "aed": 32,
       "z_godzinami_pct": 16,
       "z_opisem_pct": 97,
-      "z_kontrola_pct": 48,
+      "z_kontrola_pct": 50,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 44
     },
@@ -2506,17 +2517,6 @@
       "z_godzinami_pct": 48,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 0,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 44
-    },
-    {
-      "id": "127",
-      "powiat": "powiat rycki",
-      "wojewodztwo": "lubelskie",
-      "aed": 17,
-      "z_godzinami_pct": 35,
-      "z_opisem_pct": 100,
-      "z_kontrola_pct": 18,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 44
     },
@@ -2587,6 +2587,17 @@
       "indeks_gotowosci": 43
     },
     {
+      "id": "206",
+      "powiat": "powiat pszczyński",
+      "wojewodztwo": "śląskie",
+      "aed": 59,
+      "z_godzinami_pct": 19,
+      "z_opisem_pct": 93,
+      "z_kontrola_pct": 46,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 43
+    },
+    {
       "id": "220",
       "powiat": "powiat lubelski",
       "wojewodztwo": "lubelskie",
@@ -2634,10 +2645,10 @@
       "id": "38",
       "powiat": "powiat Sosnowiec",
       "wojewodztwo": "śląskie",
-      "aed": 40,
-      "z_godzinami_pct": 35,
+      "aed": 41,
+      "z_godzinami_pct": 34,
       "z_opisem_pct": 93,
-      "z_kontrola_pct": 25,
+      "z_kontrola_pct": 27,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 43
     },
@@ -2788,10 +2799,10 @@
       "id": "14",
       "powiat": "powiat Kraków",
       "wojewodztwo": "małopolskie",
-      "aed": 361,
+      "aed": 362,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 90,
-      "z_kontrola_pct": 39,
+      "z_kontrola_pct": 38,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 42
     },
@@ -2862,17 +2873,6 @@
       "indeks_gotowosci": 42
     },
     {
-      "id": "206",
-      "powiat": "powiat pszczyński",
-      "wojewodztwo": "śląskie",
-      "aed": 56,
-      "z_godzinami_pct": 20,
-      "z_opisem_pct": 91,
-      "z_kontrola_pct": 41,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 42
-    },
-    {
       "id": "299",
       "powiat": "powiat nowosolski",
       "wojewodztwo": "lubuskie",
@@ -2890,6 +2890,17 @@
       "aed": 49,
       "z_godzinami_pct": 18,
       "z_opisem_pct": 92,
+      "z_kontrola_pct": 45,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 42
+    },
+    {
+      "id": "9",
+      "powiat": "powiat grodziski",
+      "wojewodztwo": "mazowieckie",
+      "aed": 47,
+      "z_godzinami_pct": 15,
+      "z_opisem_pct": 94,
       "z_kontrola_pct": 45,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 42
@@ -2964,10 +2975,10 @@
       "id": "42",
       "powiat": "powiat Jaworzno",
       "wojewodztwo": "śląskie",
-      "aed": 25,
-      "z_godzinami_pct": 36,
+      "aed": 26,
+      "z_godzinami_pct": 35,
       "z_opisem_pct": 100,
-      "z_kontrola_pct": 4,
+      "z_kontrola_pct": 8,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 42
     },
@@ -3126,17 +3137,6 @@
       "indeks_gotowosci": 41
     },
     {
-      "id": "9",
-      "powiat": "powiat grodziski",
-      "wojewodztwo": "mazowieckie",
-      "aed": 45,
-      "z_godzinami_pct": 16,
-      "z_opisem_pct": 93,
-      "z_kontrola_pct": 42,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 41
-    },
-    {
       "id": "187",
       "powiat": "powiat dzierżoniowski",
       "wojewodztwo": "dolnośląskie",
@@ -3272,7 +3272,7 @@
       "id": "271",
       "powiat": "powiat będziński",
       "wojewodztwo": "śląskie",
-      "aed": 51,
+      "aed": 52,
       "z_godzinami_pct": 25,
       "z_opisem_pct": 90,
       "z_kontrola_pct": 29,
@@ -3467,6 +3467,17 @@
       "indeks_gotowosci": 40
     },
     {
+      "id": "369",
+      "powiat": "powiat Bydgoszcz",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "aed": 145,
+      "z_godzinami_pct": 37,
+      "z_opisem_pct": 76,
+      "z_kontrola_pct": 23,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 39
+    },
+    {
       "id": "136",
       "powiat": "powiat czarnkowsko-trzcianecki",
       "wojewodztwo": "wielkopolskie",
@@ -3481,10 +3492,10 @@
       "id": "322",
       "powiat": "powiat pleszewski",
       "wojewodztwo": "wielkopolskie",
-      "aed": 55,
+      "aed": 56,
       "z_godzinami_pct": 27,
       "z_opisem_pct": 75,
-      "z_kontrola_pct": 42,
+      "z_kontrola_pct": 43,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 39
     },
@@ -3588,17 +3599,6 @@
       "indeks_gotowosci": 38
     },
     {
-      "id": "369",
-      "powiat": "powiat Bydgoszcz",
-      "wojewodztwo": "kujawsko-pomorskie",
-      "aed": 144,
-      "z_godzinami_pct": 37,
-      "z_opisem_pct": 76,
-      "z_kontrola_pct": 22,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 38
-    },
-    {
       "id": "363",
       "powiat": "powiat Częstochowa",
       "wojewodztwo": "śląskie",
@@ -3654,6 +3654,17 @@
       "indeks_gotowosci": 38
     },
     {
+      "id": "286",
+      "powiat": "powiat pułtuski",
+      "wojewodztwo": "mazowieckie",
+      "aed": 17,
+      "z_godzinami_pct": 24,
+      "z_opisem_pct": 88,
+      "z_kontrola_pct": 24,
+      "od_dysponentow_pct": 0,
+      "indeks_gotowosci": 38
+    },
+    {
       "id": "196",
       "powiat": "powiat grudziądzki",
       "wojewodztwo": "kujawsko-pomorskie",
@@ -3661,17 +3672,6 @@
       "z_godzinami_pct": 6,
       "z_opisem_pct": 100,
       "z_kontrola_pct": 31,
-      "od_dysponentow_pct": 0,
-      "indeks_gotowosci": 38
-    },
-    {
-      "id": "286",
-      "powiat": "powiat pułtuski",
-      "wojewodztwo": "mazowieckie",
-      "aed": 16,
-      "z_godzinami_pct": 25,
-      "z_opisem_pct": 88,
-      "z_kontrola_pct": 19,
       "od_dysponentow_pct": 0,
       "indeks_gotowosci": 38
     },
