@@ -2,6 +2,153 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-28T10:32:20.111Z",
+   "poprzednio": 19086,
+   "teraz": 19126,
+   "dodane": 42,
+   "usuniete": 2,
+   "zmienione": 14,
+   "zmiany_pol": {
+    "szerokosc_geograficzna": 7,
+    "dlugosc_geograficzna": 6,
+    "opis_lokalizacji": 5,
+    "godziny_dostepnosci": 5,
+    "data_ostatniej_kontroli": 4,
+    "zdjecie_url": 3,
+    "nazwa": 2,
+    "wewnatrz_budynku": 1,
+    "dostep": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14514297001",
+      "nazwa": "AED: kapsuła zewnętrzna na budynku remizy",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14514362301",
+      "nazwa": "AED: Obecnie w jednostce OSP, po 01.01.2027 w kapsule zewnetrznej",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14514416201",
+      "nazwa": "AED: OSP Drwalew",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14515655039",
+      "nazwa": "AED: On the wall left of the main entrance",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14515843801",
+      "nazwa": "OSP Siedmiorogów Drugi",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14515845102",
+      "nazwa": "OSP Bruczków",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14515861601",
+      "nazwa": "OSP Karolew",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14516210502",
+      "nazwa": "Straż Pożarna",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [
+     {
+      "aed_uid": "PL-AED-osm-node-14157179301",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9457864237",
+      "nazwa": "Zespół Szkół Ekonomiczno Chemicznych w Trzebini",
+      "miejscowosc": ""
+     }
+    ],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10841671569",
+      "nazwa": "OSP Małe Ciche",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "opis_lokalizacji",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12582325280",
+      "nazwa": "AED: na korytarzu",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12583297789",
+      "nazwa": "AED: obok wejścia do Sali Teatralnej",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12594342399",
+      "nazwa": "AED: w poczekalni dworca",
+      "pola": [
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-12691984797",
+      "nazwa": "AED: na ścianie szkoły",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13615249242",
+      "nazwa": "Powiatowa Stacja Sanitarno-Epidemiologiczna w Sosnowcu",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "godziny_dostepnosci",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14154906101",
+      "nazwa": "AED: Na ścianie frontowej budynku OSP Krzeszów",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "dlugosc_geograficzna",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna",
+       "zdjecie_url"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14245266501",
+      "nazwa": "AED: Kapsuła AED przy wejściu do budynku",
+      "pola": [
+       "dlugosc_geograficzna",
+       "szerokosc_geograficzna"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-23T09:18:22.991Z",
    "poprzednio": 19045,
    "teraz": 19086,
