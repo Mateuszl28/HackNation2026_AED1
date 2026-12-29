@@ -2,6 +2,154 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-29T10:11:31.371Z",
+   "poprzednio": 19126,
+   "teraz": 19142,
+   "dodane": 16,
+   "usuniete": 0,
+   "zmienione": 10,
+   "zmiany_pol": {
+    "godziny_dostepnosci": 7,
+    "nazwa": 7,
+    "dysponent": 6,
+    "dostep": 4,
+    "opis_lokalizacji": 4,
+    "dlugosc_geograficzna": 3,
+    "szerokosc_geograficzna": 3,
+    "wewnatrz_budynku": 2,
+    "data_ostatniej_kontroli": 1,
+    "kondygnacja": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14528544902",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528546902",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528547501",
+      "nazwa": "AED: Na ścianie świetlicy wiejskiej na przeciwko stacji paliw",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528557901",
+      "nazwa": "AED: W Domu Pomocy Społecznej „Jawor”.",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528830862",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528924701",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528924702",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14528938001",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-10181494329",
+      "nazwa": "OSP Sieciechowice",
+      "pola": [
+       "dostep",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13744258961",
+      "nazwa": "OSP Stara Niedziałka",
+      "pola": [
+       "dostep",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14423864901",
+      "nazwa": "AED: Przy wejściu głównym do szkoły, po schodach, na 1 piętrze",
+      "pola": [
+       "dlugosc_geograficzna",
+       "nazwa",
+       "opis_lokalizacji",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14514297001",
+      "nazwa": "OSP Ldzań",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "nazwa",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14517824001",
+      "nazwa": "OSP Rudzienko",
+      "pola": [
+       "dlugosc_geograficzna",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "szerokosc_geograficzna"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-7012287468",
+      "nazwa": "KWS Polska",
+      "pola": [
+       "godziny_dostepnosci"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9437549617",
+      "nazwa": "OSP Widzów",
+      "pola": [
+       "dostep",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa",
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9437937873",
+      "nazwa": "Starostwo Powiatowe Powiatu Rybnickiego",
+      "pola": [
+       "data_ostatniej_kontroli",
+       "kondygnacja"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-28T10:32:20.111Z",
    "poprzednio": 19086,
    "teraz": 19126,
