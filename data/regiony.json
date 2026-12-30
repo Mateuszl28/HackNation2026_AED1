@@ -1,5 +1,5 @@
 {
-  "data_wygenerowania": "2026-12-29",
+  "data_wygenerowania": "2026-12-30",
   "zrodlo_ludnosci": "GUS, stan na 31.12.2023 (zaokrąglone)",
   "regiony": [
     {
@@ -57,8 +57,8 @@
     {
       "wojewodztwo": "podkarpackie",
       "terc": "18",
-      "aed": 1375,
-      "na_100_tys": 66.1,
+      "aed": 1376,
+      "na_100_tys": 66.2,
       "z_godzinami_pct": 44,
       "z_opisem_pct": 95,
       "z_kontrola_pct": 23,
@@ -122,7 +122,7 @@
     {
       "wojewodztwo": "mazowieckie",
       "terc": "14",
-      "aed": 2511,
+      "aed": 2512,
       "na_100_tys": 45.5,
       "z_godzinami_pct": 35,
       "z_opisem_pct": 91,
@@ -135,7 +135,7 @@
     {
       "wojewodztwo": "małopolskie",
       "terc": "12",
-      "aed": 1755,
+      "aed": 1756,
       "na_100_tys": 51.2,
       "z_godzinami_pct": 31,
       "z_opisem_pct": 92,

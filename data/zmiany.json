@@ -2,6 +2,71 @@
  "opis": "Dziennik zmian zbioru AED (porównanie kolejnych aktualizacji po aed_uid)",
  "historia": [
   {
+   "data": "2026-12-30T10:03:55.068Z",
+   "poprzednio": 19142,
+   "teraz": 19145,
+   "dodane": 3,
+   "usuniete": 0,
+   "zmienione": 3,
+   "zmiany_pol": {
+    "dysponent": 2,
+    "godziny_dostepnosci": 2,
+    "nazwa": 2,
+    "dostep": 1,
+    "opis_lokalizacji": 1,
+    "wewnatrz_budynku": 1
+   },
+   "przyklady": {
+    "dodane": [
+     {
+      "aed_uid": "PL-AED-osm-node-14531043549",
+      "nazwa": "Kościół św. Rafała Kalinowskiego w Kluszkowcach",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14531157902",
+      "nazwa": "AED: W budynku portierni ochrony",
+      "miejscowosc": ""
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-14531239902",
+      "nazwa": "Defibrylator AED",
+      "miejscowosc": ""
+     }
+    ],
+    "usuniete": [],
+    "zmienione": [
+     {
+      "aed_uid": "PL-AED-osm-node-13673826001",
+      "nazwa": "OSP Mizerna",
+      "pola": [
+       "dostep",
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-13673897101",
+      "nazwa": "OSP Kluszkowce",
+      "pola": [
+       "dysponent",
+       "godziny_dostepnosci",
+       "nazwa"
+      ]
+     },
+     {
+      "aed_uid": "PL-AED-osm-node-9570955578",
+      "nazwa": "OSP Czarna",
+      "pola": [
+       "opis_lokalizacji",
+       "wewnatrz_budynku"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "data": "2026-12-29T10:11:31.371Z",
    "poprzednio": 19126,
    "teraz": 19142,
